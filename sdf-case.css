@@ -5,7 +5,7 @@
 .sdf-case{--case-accent:#f2cd00;--case-line:#e8e5d8;--sdf-ink:#6e5800;--sdf-yellow:#fde035;--sdf-mc:#fde035;--sdf-levi:#e02b2b;--sdf-api:#31d2c1;--sdf-drift:#c0362c}
 .sdf-case .story-nav a:hover,.sdf-case .story-nav a[aria-current=true]{color:var(--sdf-ink)}
 .sdf-case .story-section .rule{background:#fff8d1}
-.sdf-case .case-end .back-to-top:hover{background:#2a2a2a}
+.sdf-case .case-end .back-to-top:hover,.sdf-case .case-end .back-to-top:focus-visible{background:var(--sdf-yellow);color:#1b1b1b}
 .sdf-case .fb-sty__dots i.is-active{background:#d9b700}
 .sdf-case .decrypt-word{display:inline-block;white-space:nowrap}
 .sdf-case .case-hero h1{overflow-wrap:normal;word-break:normal;hyphens:none}
@@ -71,7 +71,7 @@
 .sc-bar{display:flex;align-items:center;gap:10px}
 .sc-tabs{flex:1;display:flex;gap:6px;overflow-x:auto;scrollbar-width:none;min-width:0}
 .sc-tab,.sc-open{flex:none;border:1px solid #d9d6cc;background:#fff;color:#4a4f58;border-radius:999px;padding:7px 14px;font-size:13px;transition:background .2s,color .2s,border-color .2s}
-.sc-open{margin-left:auto;border-color:#202023;color:#202023;background:transparent}
+.sc-open{margin-left:auto;border-color:#d9d6cc;color:#202023;background:transparent}
 .sc-tab:hover,.sc-open:hover{background:var(--sdf-yellow);border-color:var(--sdf-yellow);color:#1b1b1b}
 .sc-tab[aria-current=step]{background:#202023;border-color:#202023;color:#fff}
 .sc-tab[aria-current=step]:hover{background:var(--sdf-yellow);border-color:var(--sdf-yellow);color:#1b1b1b}
@@ -131,3 +131,37 @@
 
 /* Keep the shared case title scale; fit the longest word on narrow phones. */
 @media(max-width:600px){.sdf-case .case-hero h1{font-size:clamp(38px,11vw,64px)}}
+
+/* Same thin divider and range control as the other case studies. */
+.sdf-wipe{position:relative;margin:35px 0}
+.sdf-wipe.is-scroll-linked .comparison-pin{position:sticky;top:var(--pin-top,100px)}
+.sdf-case .sdf-wipe .comparison-pin{margin:0}
+.sdf-wipe .comparison-panel{width:min(100%,calc((100svh - 240px) * var(--sdf-ratio)));margin-inline:auto}
+.sdf-wipe .comparison-stage{aspect-ratio:var(--sdf-ratio);background:#0d2330}
+.sdf-wipe .comparison-divider{background:var(--case-accent)}
+.sdf-comparison-notes{display:grid;grid-template-columns:1fr 1fr;gap:24px;margin:24px 0 44px}
+.sdf-comparison-notes>div{display:grid;align-content:start;gap:8px}
+.sc-open{display:inline-flex;align-items:center;gap:6px;white-space:nowrap}
+.sc-open span[aria-hidden]{font-size:1.15em;line-height:1}
+@media(max-width:600px){.sdf-comparison-notes{grid-template-columns:1fr}}
+@media(prefers-reduced-motion:reduce){.sdf-wipe.is-scroll-linked .comparison-pin{position:static}}
+
+/* A single scroll-driven camera moves through the three complete screenshots. */
+.sdf-camera{position:relative;margin:44px 0}
+.sdf-case .sdf-camera-pin{margin:0;display:flex;align-items:center;justify-content:center}
+.sdf-camera.is-camera-ready .sdf-camera-pin{position:sticky;top:var(--camera-top,100px);height:var(--camera-height)}
+.sdf-camera-view{width:100%;min-width:0}
+.sdf-camera-stage{position:relative;width:100%;overflow:hidden;border-radius:12px}
+.sdf-camera-world{position:relative;display:flex;gap:16px;align-items:center;transform-origin:0 0;will-change:transform}
+.sdf-case .sdf-camera-card{flex:0 0 calc((100% - 32px)/3);min-width:0;padding:0;border:0;background:#eef1ed;overflow:hidden;border-radius:12px;aspect-ratio:8/5}
+.sdf-case .sdf-camera-card img{display:block;width:100%;height:100%;max-height:none;border-radius:0;object-fit:contain}
+.sdf-camera-labels{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;margin-top:14px;font:400 11px/1.4 var(--case-mono);letter-spacing:.04em;text-transform:uppercase;color:var(--case-label)}
+.sdf-camera-labels span{transition:opacity .2s}
+.sdf-camera-labels .is-current{color:var(--sdf-ink)}
+.sdf-camera-view figcaption{margin-top:16px}
+.sdf-camera-card:focus-visible{outline:2px solid var(--case-accent);outline-offset:-3px}
+@media(max-width:600px){.sdf-camera-world,.sdf-camera-labels{gap:10px}.sdf-case .sdf-camera-card{flex-basis:calc((100% - 20px)/3)}.sdf-camera-labels{font-size:9px;letter-spacing:0}}
+@media(prefers-reduced-motion:reduce){.sdf-camera-world{will-change:auto}.sdf-camera-labels span{transition:none}}
+
+.sdf-case .sdf-camera-card:nth-child(2){background:#10171f}
+.sdf-case .sdf-camera-card:nth-child(3){background:#fff}

@@ -27,3 +27,10 @@
 .about-bio .about-reveal{opacity:0;transform:translateY(22px);transition:opacity .65s ease,transform .75s cubic-bezier(.22,1,.36,1);transition-delay:calc(var(--reveal-index,0) * .12s)}
 .about-bio .about-reveal.is-revealed{opacity:1;transform:none}
 @media(prefers-reduced-motion:reduce){.about-bio .about-reveal{opacity:1;transform:none;transition:none}}
+
+/* Captions appear with the existing photo hover/focus animation. */
+.about-photo figcaption{opacity:0;visibility:hidden;transform:translateY(4px);transition:opacity .2s ease,transform .2s ease,visibility .2s;pointer-events:none}
+.about-photo--portrait figcaption{top:auto;bottom:100%;padding:0 0 12px}
+.about-photo:focus-visible figcaption{opacity:1;visibility:visible;transform:none}
+@media(hover:hover){.about-photo:hover figcaption{opacity:1;visibility:visible;transform:none}}
+@media(prefers-reduced-motion:reduce){.about-photo figcaption{transition:none;transform:none}}

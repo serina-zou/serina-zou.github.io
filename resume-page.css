@@ -1,0 +1,13 @@
+/* Résumé uses the portfolio heading, navigation and pill styling. */
+.resume-page{width:min(1160px,88vw);margin:0 auto;padding:64px 0 100px}
+.resume-page h1{margin:0 0 24px}
+.resume-actions{display:flex;flex-wrap:wrap;gap:12px;margin:28px 0 40px}
+.resume-action{display:inline-flex;align-items:center;gap:8px;padding:13px 20px;border:1px solid #222125;border-radius:999px;background:#222125;color:#fff;font-size:14px;line-height:1.2;text-decoration:none;transition:background .2s,color .2s}
+.resume-action--secondary{background:transparent;color:#222125}
+.resume-action:hover{background:#444;color:#fff}
+.resume-action svg{width:1em;height:1em;flex:none}
+.resume-document{display:block;width:min(850px,100%);margin:0 auto;background:#fff;box-shadow:0 6px 30px #0000000d;border:1px solid #e5e5e5;border-radius:12px;overflow:hidden}
+.resume-document img{display:block;width:100%;height:auto}
+.resume-document:focus-visible,.resume-action:focus-visible{outline:2px solid #222125;outline-offset:5px}
+@media(max-width:750px){.resume-page{padding-top:42px}.resume-page h1{font-size:45px}.resume-actions{margin-bottom:28px}}
+@media(prefers-reduced-motion:reduce){.resume-action{transition:none}}
