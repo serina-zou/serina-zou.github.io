@@ -1,0 +1,82 @@
+<svg class="case-graphic" data-source="assets/flobrain-svg/07-placement-explorations.svg" data-alt="Three low-fidelity layouts: AI Buddy as a full page that hides the project (rejected), as a popup that covers the project and scrolls in a small window (rejected), and as a right-side panel that keeps the project visible (chosen)." aria-hidden="true" focusable="false" width="1440" height="560" viewBox="0 0 1440 560" fill="none" xmlns="http://www.w3.org/2000/svg">
+<rect width="1440" height="560" rx="28" fill="#FAFAF8"/>
+<text x="40" y="46" font-family="&quot;Geist Mono&quot;, ui-monospace, Menlo, monospace" font-size="13" font-weight="600" fill="#5E5A66" text-anchor="start" letter-spacing="1">A  FULL PAGE</text>
+<rect x="40" y="70" width="420" height="300" rx="10" fill="#FFFFFF" style="stroke:#BDBDB8;stroke-width:1.5"/>
+<rect x="40" y="70" width="80" height="300" rx="10" fill="#F2F2F0"/>
+<rect x="54" y="110" width="44" height="8" rx="4" fill="#DCDCD8"/>
+<rect x="54" y="132" width="44" height="8" rx="4" fill="#DCDCD8"/>
+<rect x="54" y="154" width="44" height="8" rx="4" fill="#DCDCD8"/>
+<rect x="54" y="176" width="44" height="8" rx="4" fill="#DCDCD8"/>
+<rect x="54" y="198" width="52" height="8" rx="4" fill="#BDBDB8"/>
+<rect x="136" y="84" width="150" height="14" rx="7" fill="#F2F2F0" style="stroke:#DCDCD8;stroke-width:1"/>
+<rect x="136" y="116" width="120" height="14" rx="4" fill="#BDBDB8"/>
+<rect x="136" y="146" width="300" height="56" rx="8" fill="#FFFFFF" style="stroke:#DCDCD8;stroke-width:1.5"/>
+<circle cx="162" cy="174" r="14" fill="#DCDCD8"/>
+<rect x="186" y="162" width="100" height="8" rx="4" fill="#BDBDB8"/><rect x="186" y="178" width="140" height="7" rx="3.5" fill="#DCDCD8"/>
+<rect x="370" y="164" width="52" height="20" rx="5" style="stroke:#6F6F6A;stroke-width:1.5" fill="#FFFFFF"/>
+<rect x="136" y="214" width="300" height="56" rx="8" fill="#FFFFFF" style="stroke:#DCDCD8;stroke-width:1.5"/>
+<circle cx="162" cy="242" r="14" fill="#DCDCD8"/>
+<rect x="186" y="230" width="100" height="8" rx="4" fill="#BDBDB8"/><rect x="186" y="246" width="140" height="7" rx="3.5" fill="#DCDCD8"/>
+<rect x="370" y="232" width="52" height="20" rx="5" style="stroke:#6F6F6A;stroke-width:1.5" fill="#FFFFFF"/>
+<rect x="136" y="282" width="300" height="56" rx="8" fill="#FFFFFF" style="stroke:#DCDCD8;stroke-width:1.5"/>
+<circle cx="162" cy="310" r="14" fill="#DCDCD8"/>
+<rect x="186" y="298" width="100" height="8" rx="4" fill="#BDBDB8"/><rect x="186" y="314" width="140" height="7" rx="3.5" fill="#DCDCD8"/>
+<rect x="370" y="300" width="52" height="20" rx="5" style="stroke:#6F6F6A;stroke-width:1.5" fill="#FFFFFF"/>
+<text x="286" y="358" font-family="&quot;Geist Mono&quot;, ui-monospace, Menlo, monospace" font-size="11" font-weight="400" fill="#8A8592" text-anchor="middle" >no project in view</text>
+<circle cx="54" cy="402" r="13" fill="#9B4A3F"/>
+<text x="54" y="407" font-family="Geist, &quot;Helvetica Neue&quot;, Arial, sans-serif" font-size="15" font-weight="700" fill="#FFFFFF" text-anchor="middle" >✕</text>
+<text x="76" y="407" font-family="Geist, &quot;Helvetica Neue&quot;, Arial, sans-serif" font-size="15" font-weight="600" fill="#9B4A3F" text-anchor="start" >Rejected</text>
+<text x="40" y="438" font-family="Geist, &quot;Helvetica Neue&quot;, Arial, sans-serif" font-size="14" font-weight="400" fill="#3B3742" text-anchor="start" >Hides the project you are asking about.</text>
+<text x="500" y="46" font-family="&quot;Geist Mono&quot;, ui-monospace, Menlo, monospace" font-size="13" font-weight="600" fill="#5E5A66" text-anchor="start" letter-spacing="1">B  POPUP</text>
+<rect x="500" y="70" width="420" height="300" rx="10" fill="#FFFFFF" style="stroke:#BDBDB8;stroke-width:1.5"/>
+<rect x="500" y="70" width="80" height="300" rx="10" fill="#F2F2F0"/>
+<rect x="514" y="110" width="44" height="8" rx="4" fill="#DCDCD8"/>
+<rect x="514" y="132" width="44" height="8" rx="4" fill="#BDBDB8"/>
+<rect x="514" y="154" width="44" height="8" rx="4" fill="#DCDCD8"/>
+<rect x="514" y="176" width="44" height="8" rx="4" fill="#DCDCD8"/>
+<rect x="514" y="198" width="52" height="8" rx="4" fill="#DCDCD8"/>
+<rect x="596" y="84" width="150" height="14" rx="7" fill="#F2F2F0" style="stroke:#DCDCD8;stroke-width:1"/>
+<rect x="596" y="116" width="170" height="16" rx="4" fill="#BDBDB8"/>
+<rect x="596" y="150" width="300" height="80" rx="8" fill="#F2F2F0" style="stroke:#DCDCD8;stroke-width:1"/>
+<rect x="596" y="246" width="300" height="90" rx="8" fill="#F2F2F0" style="stroke:#DCDCD8;stroke-width:1"/>
+<rect x="650" y="134" width="210" height="190" rx="10" fill="#FFFFFF" style="stroke:#6F6F6A;stroke-width:2"/>
+<rect x="662" y="148" width="70" height="9" rx="4.5" fill="#BDBDB8"/>
+<rect x="662" y="170" width="170" height="54" rx="7" fill="#FFFFFF" style="stroke:#DCDCD8;stroke-width:1.5"/>
+<circle cx="684" cy="197" r="12" fill="#DCDCD8"/><rect x="704" y="188" width="80" height="7" rx="3.5" fill="#BDBDB8"/>
+<rect x="662" y="234" width="170" height="54" rx="7" fill="#FFFFFF" style="stroke:#DCDCD8;stroke-width:1.5"/>
+<circle cx="684" cy="261" r="12" fill="#DCDCD8"/><rect x="704" y="252" width="80" height="7" rx="3.5" fill="#BDBDB8"/>
+<rect x="844" y="170" width="5" height="40" rx="2.5" fill="#6F6F6A"/>
+<path d="M854 240V280M848 272L854 280L860 272" stroke="#6F6F6A" stroke-width="1.5" stroke-linecap="round" fill="none"/>
+<circle cx="514" cy="402" r="13" fill="#9B4A3F"/>
+<text x="514" y="407" font-family="Geist, &quot;Helvetica Neue&quot;, Arial, sans-serif" font-size="15" font-weight="700" fill="#FFFFFF" text-anchor="middle" >✕</text>
+<text x="536" y="407" font-family="Geist, &quot;Helvetica Neue&quot;, Arial, sans-serif" font-size="15" font-weight="600" fill="#9B4A3F" text-anchor="start" >Rejected</text>
+<text x="500" y="438" font-family="Geist, &quot;Helvetica Neue&quot;, Arial, sans-serif" font-size="14" font-weight="400" fill="#3B3742" text-anchor="start" >Covers the work; the list scrolls in a small window.</text>
+<text x="960" y="46" font-family="&quot;Geist Mono&quot;, ui-monospace, Menlo, monospace" font-size="13" font-weight="600" fill="#1C1B1E" text-anchor="start" letter-spacing="1">C  SIDE PANEL</text>
+<rect x="960" y="70" width="420" height="300" rx="10" fill="#FFFFFF" style="stroke:#BDBDB8;stroke-width:1.5"/>
+<rect x="960" y="70" width="80" height="300" rx="10" fill="#F2F2F0"/>
+<rect x="974" y="110" width="44" height="8" rx="4" fill="#DCDCD8"/>
+<rect x="974" y="132" width="44" height="8" rx="4" fill="#BDBDB8"/>
+<rect x="974" y="154" width="44" height="8" rx="4" fill="#DCDCD8"/>
+<rect x="974" y="176" width="44" height="8" rx="4" fill="#DCDCD8"/>
+<rect x="974" y="198" width="52" height="8" rx="4" fill="#DCDCD8"/>
+<rect x="1056" y="84" width="150" height="14" rx="7" fill="#F2F2F0" style="stroke:#DCDCD8;stroke-width:1"/>
+<rect x="1056" y="116" width="170" height="16" rx="4" fill="#BDBDB8"/>
+<rect x="1056" y="150" width="170" height="80" rx="8" fill="#F2F2F0" style="stroke:#DCDCD8;stroke-width:1"/>
+<rect x="1056" y="246" width="170" height="90" rx="8" fill="#F2F2F0" style="stroke:#DCDCD8;stroke-width:1"/>
+<rect x="1242" y="71" width="137" height="298" fill="#FFFFFF" style="stroke:#1C1B1E;stroke-width:2"/>
+<rect x="1254" y="86" width="64" height="9" rx="4.5" fill="#6F6F6A"/>
+<rect x="1252" y="110" width="117" height="60" rx="7" fill="#FFFFFF" style="stroke:#BDBDB8;stroke-width:1.5"/>
+<circle cx="1270" cy="130" r="10" fill="#DCDCD8"/><rect x="1286" y="125" width="60" height="7" rx="3.5" fill="#BDBDB8"/>
+<rect x="1312" y="148" width="46" height="14" rx="4" style="stroke:#6F6F6A;stroke-width:1.2" fill="#FFFFFF"/>
+<rect x="1252" y="180" width="117" height="60" rx="7" fill="#FFFFFF" style="stroke:#BDBDB8;stroke-width:1.5"/>
+<circle cx="1270" cy="200" r="10" fill="#DCDCD8"/><rect x="1286" y="195" width="60" height="7" rx="3.5" fill="#BDBDB8"/>
+<rect x="1312" y="218" width="46" height="14" rx="4" style="stroke:#6F6F6A;stroke-width:1.2" fill="#FFFFFF"/>
+<rect x="1252" y="250" width="117" height="60" rx="7" fill="#FFFFFF" style="stroke:#BDBDB8;stroke-width:1.5"/>
+<circle cx="1270" cy="270" r="10" fill="#DCDCD8"/><rect x="1286" y="265" width="60" height="7" rx="3.5" fill="#BDBDB8"/>
+<rect x="1312" y="288" width="46" height="14" rx="4" style="stroke:#6F6F6A;stroke-width:1.2" fill="#FFFFFF"/>
+<rect x="1252" y="338" width="117" height="20" rx="10" style="stroke:#BDBDB8;stroke-width:1.2" fill="#FFFFFF"/>
+<circle cx="974" cy="402" r="13" fill="#7661E9"/>
+<text x="974" y="407" font-family="Geist, &quot;Helvetica Neue&quot;, Arial, sans-serif" font-size="15" font-weight="700" fill="#FFFFFF" text-anchor="middle" >✓</text>
+<text x="996" y="407" font-family="Geist, &quot;Helvetica Neue&quot;, Arial, sans-serif" font-size="15" font-weight="600" fill="#7661E9" text-anchor="start" >Chosen</text>
+<text x="960" y="438" font-family="Geist, &quot;Helvetica Neue&quot;, Arial, sans-serif" font-size="14" font-weight="400" fill="#3B3742" text-anchor="start" >Project and suggestions stay on screen together.</text>
+</svg>

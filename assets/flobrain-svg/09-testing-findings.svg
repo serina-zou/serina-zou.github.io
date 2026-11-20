@@ -1,0 +1,52 @@
+<svg class="case-graphic" data-source="assets/flobrain-svg/09-testing-findings.svg" data-alt="Test setup: two FloLabs colleagues gave unmoderated written feedback and two classmates did moderated sessions, planning a kickoff in the prototype. Three findings, each linked to a built change: a note explaining skill sources, an attendance list showing accepted and pending invites, and a box explaining how free time is found. Next: mark meetings tentative or confirmed." aria-hidden="true" focusable="false" width="1440" height="660" viewBox="0 0 1440 660" fill="none" xmlns="http://www.w3.org/2000/svg">
+<rect width="1440" height="660" rx="28" fill="#FBFAFE"/>
+<text x="48" y="58" font-family="&quot;Geist Mono&quot;, ui-monospace, Menlo, monospace" font-size="12" font-weight="600" fill="#5E5A66" text-anchor="start" letter-spacing="1">TEST SETUP</text>
+<rect x="48" y="76" width="310" height="96" rx="12" fill="#FFFFFF" style="stroke:#E2DDEF;stroke-width:1.5"/>
+<text x="66" y="108" font-family="Geist, &quot;Helvetica Neue&quot;, Arial, sans-serif" font-size="17" font-weight="600" fill="#1C1B1E" text-anchor="start" >2 FloLabs colleagues</text>
+<text x="66" y="130" font-family="Geist, &quot;Helvetica Neue&quot;, Arial, sans-serif" font-size="13" font-weight="400" fill="#5E5A66" text-anchor="start" >had not worked on FloBrain</text>
+<text x="66" y="156" font-family="&quot;Geist Mono&quot;, ui-monospace, Menlo, monospace" font-size="12.5" font-weight="500" fill="#7661E9" text-anchor="start" >Unmoderated · written feedback</text>
+<rect x="378" y="76" width="310" height="96" rx="12" fill="#FFFFFF" style="stroke:#E2DDEF;stroke-width:1.5"/>
+<text x="396" y="108" font-family="Geist, &quot;Helvetica Neue&quot;, Arial, sans-serif" font-size="17" font-weight="600" fill="#1C1B1E" text-anchor="start" >2 classmates</text>
+<text x="396" y="130" font-family="Geist, &quot;Helvetica Neue&quot;, Arial, sans-serif" font-size="13" font-weight="400" fill="#5E5A66" text-anchor="start" >outside the project</text>
+<text x="396" y="156" font-family="&quot;Geist Mono&quot;, ui-monospace, Menlo, monospace" font-size="12.5" font-weight="500" fill="#7661E9" text-anchor="start" >Moderated · sessions I observed</text>
+<rect x="720" y="76" width="672" height="96" rx="12" fill="#EEEAFC"/>
+<text x="742" y="108" font-family="Geist, &quot;Helvetica Neue&quot;, Arial, sans-serif" font-size="16" font-weight="600" fill="#49398F" text-anchor="start" >Task: plan a project kickoff in the prototype</text>
+<text x="742" y="132" font-family="Geist, &quot;Helvetica Neue&quot;, Arial, sans-serif" font-size="13" font-weight="400" fill="#3B3742" text-anchor="start" >Conditions differed, so I treat results as feedback,</text>
+<text x="742" y="152" font-family="Geist, &quot;Helvetica Neue&quot;, Arial, sans-serif" font-size="13" font-weight="400" fill="#3B3742" text-anchor="start" >not comparable measurements.</text>
+<text x="48" y="214" font-family="&quot;Geist Mono&quot;, ui-monospace, Menlo, monospace" font-size="12" font-weight="600" fill="#5E5A66" text-anchor="start" letter-spacing="1">WHAT TESTERS RAN INTO</text>
+<text x="560" y="214" font-family="&quot;Geist Mono&quot;, ui-monospace, Menlo, monospace" font-size="12" font-weight="600" fill="#7661E9" text-anchor="start" letter-spacing="1">WHAT I CHANGED</text>
+<text x="1180" y="214" font-family="&quot;Geist Mono&quot;, ui-monospace, Menlo, monospace" font-size="12" font-weight="600" fill="#5E5A66" text-anchor="start" letter-spacing="1">STATUS</text>
+<rect x="48" y="236" width="1344" height="84" rx="12" fill="#FFFFFF" style="stroke:#E2DDEF;stroke-width:1.5"/>
+<circle cx="76" cy="278" r="12" fill="#7661E9"/><text x="76" y="282.5" font-family="Geist, &quot;Helvetica Neue&quot;, Arial, sans-serif" font-size="12" font-weight="700" fill="#FFFFFF" text-anchor="middle" >1</text>
+<text x="102" y="273" font-family="Geist, &quot;Helvetica Neue&quot;, Arial, sans-serif" font-size="14" font-weight="400" fill="#1C1B1E" text-anchor="start" >Skill sources were unclear: one tester couldn’t tell</text>
+<text x="102" y="294" font-family="Geist, &quot;Helvetica Neue&quot;, Arial, sans-serif" font-size="14" font-weight="400" fill="#1C1B1E" text-anchor="start" >“Listed by” from “From 2 projects.”</text>
+<path d="M500 278 H 536 M528 270 L536 278 L528 286" stroke="#7661E9" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+<text x="560" y="273" font-family="Geist, &quot;Helvetica Neue&quot;, Arial, sans-serif" font-size="14" font-weight="500" fill="#1C1B1E" text-anchor="start" >People: a “Where skills come from” note above</text>
+<text x="560" y="294" font-family="Geist, &quot;Helvetica Neue&quot;, Arial, sans-serif" font-size="14" font-weight="500" fill="#1C1B1E" text-anchor="start" >the recommendations explains both sources.</text>
+<rect x="1180" y="265" width="72" height="26" rx="13" fill="#EEEAFC"/><text x="1216" y="282.5" font-family="Geist, &quot;Helvetica Neue&quot;, Arial, sans-serif" font-size="12.5" font-weight="600" fill="#49398F" text-anchor="middle" >Built</text>
+<rect x="48" y="332" width="1344" height="84" rx="12" fill="#FFFFFF" style="stroke:#E2DDEF;stroke-width:1.5"/>
+<circle cx="76" cy="374" r="12" fill="#7661E9"/><text x="76" y="378.5" font-family="Geist, &quot;Helvetica Neue&quot;, Arial, sans-serif" font-size="12" font-weight="700" fill="#FFFFFF" text-anchor="middle" >2</text>
+<text x="102" y="369" font-family="Geist, &quot;Helvetica Neue&quot;, Arial, sans-serif" font-size="14" font-weight="400" fill="#1C1B1E" text-anchor="start" >Invite acceptance wasn’t visible: should I wait</text>
+<text x="102" y="390" font-family="Geist, &quot;Helvetica Neue&quot;, Arial, sans-serif" font-size="14" font-weight="400" fill="#1C1B1E" text-anchor="start" >for teammates to accept before booking?</text>
+<path d="M500 374 H 536 M528 366 L536 374 L528 382" stroke="#7661E9" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+<text x="560" y="369" font-family="Geist, &quot;Helvetica Neue&quot;, Arial, sans-serif" font-size="14" font-weight="500" fill="#1C1B1E" text-anchor="start" >Schedule: an attendance list above the times</text>
+<text x="560" y="390" font-family="Geist, &quot;Helvetica Neue&quot;, Arial, sans-serif" font-size="14" font-weight="500" fill="#1C1B1E" text-anchor="start" >shows who accepted and who is pending.</text>
+<rect x="1180" y="361" width="72" height="26" rx="13" fill="#EEEAFC"/><text x="1216" y="378.5" font-family="Geist, &quot;Helvetica Neue&quot;, Arial, sans-serif" font-size="12.5" font-weight="600" fill="#49398F" text-anchor="middle" >Built</text>
+<rect x="48" y="428" width="1344" height="84" rx="12" fill="#FFFFFF" style="stroke:#E2DDEF;stroke-width:1.5"/>
+<circle cx="76" cy="470" r="12" fill="#7661E9"/><text x="76" y="474.5" font-family="Geist, &quot;Helvetica Neue&quot;, Arial, sans-serif" font-size="12" font-weight="700" fill="#FFFFFF" text-anchor="middle" >3</text>
+<text x="102" y="465" font-family="Geist, &quot;Helvetica Neue&quot;, Arial, sans-serif" font-size="14" font-weight="400" fill="#1C1B1E" text-anchor="start" >Schedule context was missing: where does</text>
+<text x="102" y="486" font-family="Geist, &quot;Helvetica Neue&quot;, Arial, sans-serif" font-size="14" font-weight="400" fill="#1C1B1E" text-anchor="start" >availability come from, and what range is it?</text>
+<path d="M500 470 H 536 M528 462 L536 470 L528 478" stroke="#7661E9" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+<text x="560" y="465" font-family="Geist, &quot;Helvetica Neue&quot;, Arial, sans-serif" font-size="14" font-weight="500" fill="#1C1B1E" text-anchor="start" >Schedule: a “How free time is found” box lists</text>
+<text x="560" y="486" font-family="Geist, &quot;Helvetica Neue&quot;, Arial, sans-serif" font-size="14" font-weight="500" fill="#1C1B1E" text-anchor="start" >sources, date and hour range, time zone, last sync.</text>
+<rect x="1180" y="457" width="72" height="26" rx="13" fill="#EEEAFC"/><text x="1216" y="474.5" font-family="Geist, &quot;Helvetica Neue&quot;, Arial, sans-serif" font-size="12.5" font-weight="600" fill="#49398F" text-anchor="middle" >Built</text>
+<rect x="48" y="524" width="1344" height="84" rx="12" fill="#FFFFFF" style="stroke:#E2DDEF;stroke-width:1.5"/>
+<circle cx="76" cy="566" r="12" fill="#FFFFFF" style="stroke:#8A8592;stroke-width:1.5;stroke-dasharray:3 3"/>
+<text x="102" y="561" font-family="Geist, &quot;Helvetica Neue&quot;, Arial, sans-serif" font-size="14" font-weight="400" fill="#5E5A66" text-anchor="start" >Booking still doesn’t show whether a meeting is</text>
+<text x="102" y="582" font-family="Geist, &quot;Helvetica Neue&quot;, Arial, sans-serif" font-size="14" font-weight="400" fill="#5E5A66" text-anchor="start" >tentative while invites are pending.</text>
+<path d="M500 566 H 536 M528 558 L536 566 L528 574" stroke="#8A8592" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+<text x="560" y="561" font-family="Geist, &quot;Helvetica Neue&quot;, Arial, sans-serif" font-size="14" font-weight="400" fill="#5E5A66" text-anchor="start" >Mark meetings tentative or confirmed, then test</text>
+<text x="560" y="582" font-family="Geist, &quot;Helvetica Neue&quot;, Arial, sans-serif" font-size="14" font-weight="400" fill="#5E5A66" text-anchor="start" >whether booking should wait for acceptance.</text>
+<rect x="1180" y="553" width="72" height="26" rx="13" fill="#FFFFFF" style="stroke:#8A8592;stroke-width:1.2;stroke-dasharray:4 3"/><text x="1216" y="570.5" font-family="Geist, &quot;Helvetica Neue&quot;, Arial, sans-serif" font-size="12.5" font-weight="600" fill="#5E5A66" text-anchor="middle" >Next</text>
+<text x="48" y="640" font-family="&quot;Geist Mono&quot;, ui-monospace, Menlo, monospace" font-size="12" font-weight="400" fill="#8A8592" text-anchor="start" >These revisions have not been re-tested yet.</text>
+</svg>
