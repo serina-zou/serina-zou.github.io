@@ -20,6 +20,21 @@ def img(src, w, h, alt, cap="", cls="wide"):
             f'<img width="{w}" height="{h}" loading="lazy" decoding="async" src="{src}" alt="{alt}">{HINT}</button>{c}</figure>')
 
 
+
+def sk(src, alt, cap):
+    return (f'<figure><button class="image-expand" type="button" aria-label="Enlarge image: {alt}">'
+            f'<img width="2000" height="1414" loading="lazy" decoding="async" src="{src}" alt="{alt}">{HINT}</button><figcaption>{cap}</figcaption></figure>')
+sketches = ('<div class="sketches">'
+  + sk("assets/flobrain-hd/process/sketch-full-page.png", "Hand sketch: AI Buddy as a full page replacing the project view.", "<strong>\u2715 Full page.</strong> AI Buddy takes over the screen, so you can't see the project while asking who should join it.")
+  + sk("assets/flobrain-hd/process/sketch-popup.png", "Hand sketch: AI Buddy as a popup over the project page.", "<strong>\u2715 Popup.</strong> Covers the project, and the list has to scroll inside a small window.")
+  + sk("assets/flobrain-hd/process/sketch-side-panel.png", "Hand sketch: AI Buddy as a side panel next to the project.", "<strong>\u2713 Chosen: side panel.</strong> The project stays visible next to the suggestions; close it when you need focus.")
+  + '</div><p class="trio-cap">Placement sketches, redrawn from my internship notes.</p>')
+
+def pair(before, after, alt_b, alt_a):
+    one = lambda lbl, src, alt: (f'<figure><div class="pair-lbl">{lbl}</div><button class="image-expand" type="button" aria-label="Enlarge image: {alt}">'
+                                 f'<img width="744" height="1122" loading="lazy" decoding="async" src="{src}" alt="{alt}">{HINT}</button></figure>')
+    return '<div class="pair2">' + one("Before testing", before, alt_b) + one("After testing", after, alt_a) + '</div>'
+
 flow_svg = (ROOT / "assets/flobrain-svg/00-user-flow.svg").read_text()
 flow_alt = re.search(r'data-alt="([^"]*)"', flow_svg).group(1)
 
@@ -27,11 +42,11 @@ def decision(n, title, parts, media):
     ps = "".join(f'<p class="dec-part"><b>{k}.</b> {v}</p>' for k, v in parts)
     return f'<h3><span class="decision-number">Decision {n}</span>{title}</h3>\n{ps}\n{media}\n'
 
-d3 = re.sub(r'd3-outline-panel_PLACEHOLDER\.png', 'd3-outline-panel_PLACEHOLDER.png', B["d3"])
+d3 = B["d3"].replace('d3-outline-panel_PLACEHOLDER.png', 'd3-outline-panel.png').replace('width="760" height="1592"', 'width="760" height="1268"')
 d3 = re.sub(r'<figcaption[^>]*>.*?</figcaption>', '<figcaption style="text-align:center">Every task starts selected; tap one to leave it out.</figcaption>', d3, flags=re.S)
 comp = B["comp"].replace("<span>During the internship: a score.</span><br><span>After: the skills behind it.</span>",
                          "<span>The real screens: during the internship, a score.</span><br><span>After my review, the skills behind it.</span>")
-sty = B["sty"]
+sty = B["sty"].replace("scrolly/outline_PLACEHOLDER.png", "scrolly/outline.png")
 fig01 = B["fig01"]
 fig02 = B["fig02"]
 fig05 = B["fig05"]
@@ -121,7 +136,7 @@ story = f'''<section class="case-hero case-container"><a class="back-link" href=
  ("Why it matters", "You can't judge who should join a project if you can't see the project."),
  ("What I designed", "I compared three placements. A full page hid the project. A popup covered it and was too small for what AI Buddy needed to show. A right-side panel keeps both on screen and closes when you need focus."),
  ("Result", "The panel became the home for People, Schedule and Outline.")],
- img("assets/flobrain-svg/07-placement-explorations.svg", 1440, 560, "Three low-fidelity layouts: AI Buddy as a full page that hides the project, as a popup over it, and as a right-side panel next to it, which was chosen.", "Low-fidelity placement explorations. <em>Redrawn for this case study.</em>", cls="wide bleed") + "\n" + fig05 + "\n" + B["panelvid"])}
+ sketches+ "\n" + fig05 + "\n" + B["panelvid"])}
 </section>
 
 <section id="testing" class="story-section"><h2>Testing &amp; validation</h2>
@@ -132,7 +147,11 @@ story = f'''<section class="case-hero case-container"><a class="back-link" href=
 <div><b>2 of 4</b><span>would treat them as a starting point and still double-check, which is what I designed for</span></div>
 </div>
 {img("assets/flobrain-svg/09-testing-findings.svg", 1440, 660, "Test setup and the three findings, each linked to the change it caused, plus one next step.", "Test setup, findings and the change each one caused.", cls="wide bleed")}
-{img("assets/flobrain-svg/10-schedule-after-testing.svg", 1440, 600, "Simplified Schedule panel after testing, with an attendance list showing accepted and pending invites and a box explaining how free time is found.", "The revised Schedule panel. <em>Simplified diagram; names replaced with placeholders.</em>", cls="wide bleed")}
+<h3 class="minor">The changes in the prototype</h3>
+<p><b>Finding 1.</b> \u2460 A "Where skills come from" note above the recommendations explains both sources.</p>
+{pair("assets/flobrain-hd/testing/people-before.png", "assets/flobrain-hd/testing/people-after-annotated.png", "People tab before testing.", "People tab after testing, with the Where skills come from note marked 1.")}
+<p><b>Findings 2 and 3.</b> \u2460 An attendance list shows who accepted and who is pending before anyone books. \u2461 A "How free time is found" box names the calendar sources, date and hour range, time zone and last sync.</p>
+{pair("assets/flobrain-hd/testing/schedule-before.png", "assets/flobrain-hd/testing/schedule-after-annotated.png", "Schedule tab before testing.", "Schedule tab after testing, with an attendance list marked 1 and a How free time is found box marked 2.")}
 <p class="note">Four informal testers can show usability problems like these. They can't show how much people at a larger company would trust AI recommendations.</p>
 </section>
 
@@ -175,12 +194,14 @@ CSS = '''<style id="fb-rebuild">
 .stats{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:24px;margin:22px 0 10px}
 .stats b{display:block;font-size:40px;letter-spacing:-.04em;font-weight:500;color:#49398f;line-height:1.1}
 .stats span{display:block;font-size:14px;line-height:1.55;color:#55515d;margin-top:6px}
+.sketches{display:grid;grid-template-columns:1fr 1fr;gap:22px 18px;margin:28px 0 0}.sketches figure{margin:0}.sketches figure:last-child{grid-column:1/-1}.sketches figcaption{font-size:13px}
+.pair2{display:grid;grid-template-columns:1fr 1fr;gap:20px;margin:18px 0 26px}.pair2 figure{margin:0}.pair-lbl{font-family:var(--case-mono);font-size:11px;letter-spacing:.06em;text-transform:uppercase;color:#7a7186;margin-bottom:10px}
 .refl{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:28px;margin-top:16px}
 .refl h3{font-family:var(--case-mono);font-weight:500;font-size:11px!important;letter-spacing:.07em;text-transform:uppercase;color:#35323d;margin:0 0 8px!important}
 .refl p{margin:0;font-size:15px;line-height:1.65;color:#55515d}
 @media(min-width:1200px){.story-section figure.bleed{width:calc(100% + 130px)}}@media(min-width:1380px){.story-section figure.bleed{width:calc(100% + 250px)}}
 @media(max-width:900px){.arc{grid-template-columns:repeat(2,minmax(0,1fr));row-gap:18px}.arc li:nth-child(2)::after{display:none}}
-@media(max-width:700px){.case-hero .meta.meta-6,.stats,.refl{grid-template-columns:1fr;gap:20px}.trio{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;gap:14px;padding-bottom:8px}.trio>figure{flex:0 0 72%;scroll-snap-align:start}.arc{grid-template-columns:1fr}.arc li::after{display:none}}
+@media(max-width:700px){.case-hero .meta.meta-6,.stats,.refl{grid-template-columns:1fr;gap:20px}.trio{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;gap:14px;padding-bottom:8px}.trio>figure{flex:0 0 72%;scroll-snap-align:start}.sketches,.pair2{grid-template-columns:1fr}.arc{grid-template-columns:1fr}.arc li::after{display:none}}
 </style>'''
 s = re.sub(r'<style id="fb-rebuild">.*?</style>', '', s, flags=re.S)
 s = s.replace('</head>', CSS + '</head>', 1)
