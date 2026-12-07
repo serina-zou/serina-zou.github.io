@@ -197,6 +197,8 @@ const wakeRef={current:()=>{}};
       if (home && glyphs.length) {
         const inset = container.getBoundingClientRect().left - home.getBoundingClientRect().left + glyphs[0].box.x1;
         home.style.setProperty('--home-ink-inset', `${inset}px`);
+        const cr = container.getBoundingClientRect(), hr = home.getBoundingClientRect();
+        home.style.setProperty('--home-ink-right', `${hr.right - (cr.left + glyphs[glyphs.length - 1].box.x2)}px`);
       }
       dragging = -1;
       frame.index = -1;
