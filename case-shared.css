@@ -19,3 +19,20 @@
 .case-list{padding-left:20px}.case-list li{margin-bottom:8px}
 @media(max-width:900px){.arc{grid-template-columns:repeat(2,minmax(0,1fr));row-gap:18px}}
 @media(max-width:700px){.case-hero dl.meta.meta-6,.refl{grid-template-columns:1fr;gap:20px}.arc{grid-template-columns:1fr}}
+
+/* Dec 6 review fixes */
+.build-label{display:inline-block;margin:0 0 14px;padding:4px 10px;border:1px solid color-mix(in srgb,var(--case-accent) 45%,transparent);border-radius:999px;font-family:var(--case-mono,ui-monospace,monospace);font-size:11px;letter-spacing:.02em;color:var(--case-accent-ink,var(--case-accent))}
+.findings-text{margin:22px 0 30px}
+.findings-text .case-list li{margin-bottom:10px}
+.table-scroll{overflow-x:auto;margin:18px 0}
+.findings-table{width:100%;border-collapse:collapse;font-size:14px;line-height:1.5}
+.findings-table th{font-family:var(--case-mono,ui-monospace,monospace);font-size:11px;font-weight:500;letter-spacing:.06em;text-transform:uppercase;color:#7a7186;text-align:left;padding:8px 10px;border-bottom:1px solid #ddd9e5}
+.findings-table td{padding:12px 10px;border-bottom:1px solid #ece9f1;vertical-align:top}
+.findings-table td:first-child,.findings-table td:last-child{white-space:nowrap}
+
+.gc-redesign-static .comparison-labels{display:flex;justify-content:space-between;gap:14px;font-size:11px;line-height:1.5;margin-bottom:10px}
+.phone-pair{display:grid;grid-template-columns:1fr 1fr;gap:24px;max-width:560px;margin:28px auto 8px}
+.phone-pair figure{margin:0}
+.phone-pair .pair-lbl{font-family:var(--case-mono,ui-monospace,monospace);font-size:11px;letter-spacing:.06em;text-transform:uppercase;color:#7a7186;margin-bottom:10px}
+.phone-pair img{width:100%;height:auto;display:block;border-radius:14px}
+@media(max-width:520px){.phone-pair{gap:12px}}
