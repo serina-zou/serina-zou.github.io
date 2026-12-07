@@ -31,7 +31,37 @@ header{background:#171717;color:white;border-color:#333}.more{border:1px solid #
 .refl p{margin:0;font-size:15px;line-height:1.65;color:#55515d}
 @media(max-width:900px){.arc{grid-template-columns:repeat(2,minmax(0,1fr));row-gap:18px}}
 @media(max-width:700px){.case-hero .meta.meta-6,.stats,.refl{grid-template-columns:1fr;gap:20px}.trio{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;gap:14px;padding-bottom:8px}.trio>figure{flex:0 0 72%;scroll-snap-align:start}.sketches,.pair2{grid-template-columns:1fr}.arc{grid-template-columns:1fr}}
-</style><style>.case-list{padding-left:20px}.findings-text{margin:22px 0 30px}.findings-text .case-list li{margin-bottom:10px}.table-scroll{overflow-x:auto;margin:18px 0}.findings-table{width:100%;border-collapse:collapse;font-size:14px;line-height:1.5}.findings-table th{font-family:var(--case-mono,ui-monospace,monospace);font-size:11px;font-weight:500;letter-spacing:.06em;text-transform:uppercase;color:#7a7186;text-align:left;padding:8px 10px;border-bottom:1px solid #ddd9e5}.findings-table td{padding:12px 10px;border-bottom:1px solid #ece9f1;vertical-align:top}.findings-table td:first-child,.findings-table td:last-child{white-space:nowrap}@media(max-width:700px){.findings-table thead{display:none}.findings-table tr{display:block;padding:14px 0;border-bottom:1px solid #ece9f1}.findings-table td{display:block;border:0;padding:3px 0;white-space:normal!important}.findings-table td::before{content:attr(data-label);display:block;font-family:var(--case-mono,ui-monospace,monospace);font-size:10px;letter-spacing:.06em;text-transform:uppercase;color:#7a7186}.findings-table td[data-label="#"]:empty{display:none}}</style></head><body class="case-page"><header><a class="brand" href="index.html?v=content1">Serina Zou</a><div class="header-actions">
+</style><style>
+.tv-block{margin:36px 0}
+.tv-block h3.minor{margin-top:0}
+.tv-setup{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px}
+.tv-card{display:flex;flex-direction:column;gap:6px;padding:18px 18px 16px;border:1px solid var(--case-line);border-radius:14px;background:#fff}
+.tv-card b{font-size:17px;font-weight:500;letter-spacing:-.01em;color:var(--case-label);line-height:1.3}
+.tv-card span{font-size:14px;line-height:1.5;color:#55515d}
+.tv-card em{font-style:normal;font-family:var(--case-mono);font-weight:500;font-size:11px;letter-spacing:.06em;text-transform:uppercase;color:#77717f;margin-top:auto;padding-top:10px}
+.tv-card.tv-task{background:#f4f1fb;border-color:#e4ddf7}
+.tv-card.tv-task em{order:-1;margin:0;padding:0}
+.tv-note{margin:14px 0 0;font-size:13px;line-height:1.55;color:#807a89;font-style:italic}
+.table-scroll{overflow-x:auto;margin:0}
+.findings-table{width:100%;border-collapse:collapse;font-size:14px;line-height:1.55}
+.findings-table th{font-family:var(--case-mono);font-size:11px;font-weight:500;letter-spacing:.06em;text-transform:uppercase;color:#77717f;text-align:left;padding:0 12px 10px;border-bottom:1px solid var(--case-line)}
+.findings-table td{padding:16px 12px;border-bottom:1px solid var(--case-line);vertical-align:top;color:#35323d}
+.findings-table th:first-child,.findings-table td:first-child{padding-left:0;width:44px}
+.findings-table td:last-child{white-space:nowrap}
+.tv-num{display:inline-grid;place-items:center;width:24px;height:24px;box-sizing:border-box;border-radius:50%;background:#49398f;color:#fff;font-family:var(--case-mono);font-size:12px;font-weight:500}
+.tv-num-next{background:transparent;color:#49398f;border:1.5px dashed #a99ae8}
+.tv-status{display:inline-block;padding:4px 10px;border-radius:999px;font-family:var(--case-mono);font-size:11px;font-weight:500;letter-spacing:.06em;text-transform:uppercase;background:#efebfb;color:#49398f;border:1px solid transparent}
+.tv-status-next{background:transparent;border:1px dashed #a99ae8}
+.tv-next td{background:#faf9fd;color:#55515d}
+.tv-change{display:grid;grid-template-columns:auto 1fr;gap:10px 18px;align-items:start;margin:24px 0 14px}
+.tv-tag{font-family:var(--case-mono);font-weight:500;font-size:11px;line-height:1;letter-spacing:.06em;text-transform:uppercase;color:#77717f;padding:7px 12px;border:1px solid #dcd8e3;border-radius:999px;white-space:nowrap}
+.tv-marks{list-style:none;margin:0;padding:0;display:grid;gap:8px}
+.tv-marks li{display:grid;grid-template-columns:22px 1fr;gap:10px;font-size:15px;line-height:1.55;color:#35323d}
+.tv-mark{display:inline-grid;place-items:center;width:22px;height:22px;border-radius:50%;background:#49398f;color:#fff;font-family:var(--case-mono);font-size:11px;font-weight:500;margin-top:1px}
+@media(max-width:760px){.tv-setup{grid-template-columns:1fr}.tv-change{grid-template-columns:1fr}.tv-change .tv-tag{justify-self:start}}
+@media(max-width:700px){.findings-table thead{display:none}.findings-table tr{display:block;padding:16px 0;border-bottom:1px solid var(--case-line)}.findings-table td{display:block;border:0;padding:4px 0!important;width:auto!important;white-space:normal!important;background:transparent!important}.findings-table td:not(:first-child)::before{content:attr(data-label);display:block;font-family:var(--case-mono);font-size:10px;font-weight:500;letter-spacing:.06em;text-transform:uppercase;color:#77717f;margin:6px 0 2px}tr.tv-next{background:#faf9fd;padding-left:12px;padding-right:12px;border-radius:10px}}
+</style>
+</head><body class="case-page"><header><a class="brand" href="index.html?v=content1">Serina Zou</a><div class="header-actions">
 <div class="header-disclosure"><button class="header-icon cat-link" aria-label="Meet my cat!" aria-expanded="false" aria-controls="cat-links"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32" fill="none" aria-hidden="true"><path d="M6.4 15.1C5.7 12.7 5.3 7.3 7.1 5.5c1.5-1.1 5.1 2.6 6.1 3.1a16 16 0 0 1 5.6 0c1.5-.9 4.5-4 6-2.8 1.7 1.4 1 7 .6 9.3 1.2 1.9 1.6 3.9 1.1 6.1C25.5 25.7 21 28 16 28S6.5 25.7 5.5 21.2c-.5-2.2-.2-4.2.9-6.1Z" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/><g fill="currentColor"><ellipse cx="11.6" cy="17.8" rx="1.25" ry="1.75"/><ellipse cx="20.4" cy="17.8" rx="1.25" ry="1.75"/><path d="M14.4 21.2q1.6-1 3.2 0L16 22.6Z"/></g><path d="M16 22.5c-.8 1.3-2 1.1-2.7.5m2.7-.5c.8 1.3 2 1.1 2.7.5M7 20l-4.4-.8M7.4 23l-4 1.1M25 20l4.4-.8M24.6 23l4 1.1" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"/></svg></button><div class="header-pills" id="cat-links" inert><a class="header-pill" href="cat/animation.html?v=groom-ear9">Meet my cat!</a></div></div>
 <nav class="site-nav" aria-label="Main"><a href="index.html#work">Work</a><a href="resume.html">Résumé</a><a href="about.html">About</a></nav>
 </div></header><main id="main-content">
@@ -383,23 +413,30 @@ header{background:#171717;color:white;border-color:#333}.more{border:1px solid #
 <div><b>2 of 4</b><span>would treat them as a starting point and still double-check, which is what I designed for</span></div>
 </div>
 
-<div class="findings-text">
+<div class="tv-block">
 <h3 class="minor">Test setup</h3>
-<ul class="case-list">
-<li>2 FloLabs colleagues<br>had not worked on FloBrain<br>Unmoderated · written feedback</li>
-<li>2 classmates<br>outside the project<br>Moderated · sessions I observed</li>
-<li>Task: plan a project kickoff in the prototype</li>
-</ul>
-<p>Conditions differed, so I treat results as feedback, not comparable measurements.</p>
+<div class="tv-setup">
+ <div class="tv-card"><b>2 FloLabs colleagues</b><span>had not worked on FloBrain</span><em>Unmoderated · written feedback</em></div>
+ <div class="tv-card"><b>2 classmates</b><span>outside the project</span><em>Moderated · sessions I observed</em></div>
+ <div class="tv-card tv-task"><em>Task:</em><b>plan a project kickoff in the prototype</b></div>
+</div>
+<p class="tv-note">Conditions differed, so I treat results as feedback, not comparable measurements.</p>
+</div>
+
+<div class="tv-block">
 <div class="table-scroll"><table class="findings-table"><thead><tr><th scope="col">#</th><th scope="col">What testers ran into</th><th scope="col">What I changed</th><th scope="col">Status</th></tr></thead><tbody>
-<tr><td data-label="#">1</td><td data-label="What testers ran into">Skill sources were unclear: one tester couldn’t tell “Listed by” from “From 2 projects.”</td><td data-label="What I changed">People: a “Where skills come from” note above the recommendations explains both sources.</td><td data-label="Status">Built</td></tr><tr><td data-label="#">2</td><td data-label="What testers ran into">Invite acceptance wasn’t visible: should I wait for teammates to accept before booking?</td><td data-label="What I changed">Schedule: an attendance list above the times shows who accepted and who is pending.</td><td data-label="Status">Built</td></tr><tr><td data-label="#">3</td><td data-label="What testers ran into">Schedule context was missing: where does availability come from, and what range is it?</td><td data-label="What I changed">Schedule: a “How free time is found” box lists sources, date and hour range, time zone, last sync.</td><td data-label="Status">Built</td></tr><tr><td data-label="#"></td><td data-label="What testers ran into">Booking still doesn’t show whether a meeting is tentative while invites are pending.</td><td data-label="What I changed">Mark meetings tentative or confirmed, then test whether booking should wait for acceptance.</td><td data-label="Status">Next</td></tr></tbody></table></div>
-<p>These revisions have not been re-tested yet.</p>
+<tr><td data-label="#"><span class="tv-num">1</span></td><td data-label="What testers ran into">Skill sources were unclear: one tester couldn’t tell “Listed by” from “From 2 projects.”</td><td data-label="What I changed">People: a “Where skills come from” note above the recommendations explains both sources.</td><td data-label="Status"><span class="tv-status">Built</span></td></tr>
+<tr><td data-label="#"><span class="tv-num">2</span></td><td data-label="What testers ran into">Invite acceptance wasn’t visible: should I wait for teammates to accept before booking?</td><td data-label="What I changed">Schedule: an attendance list above the times shows who accepted and who is pending.</td><td data-label="Status"><span class="tv-status">Built</span></td></tr>
+<tr><td data-label="#"><span class="tv-num">3</span></td><td data-label="What testers ran into">Schedule context was missing: where does availability come from, and what range is it?</td><td data-label="What I changed">Schedule: a “How free time is found” box lists sources, date and hour range, time zone, last sync.</td><td data-label="Status"><span class="tv-status">Built</span></td></tr>
+<tr class="tv-next"><td data-label="#"><span class="tv-num tv-num-next" role="img" aria-label="Open issue">+</span></td><td data-label="What testers ran into">Booking still doesn’t show whether a meeting is tentative while invites are pending.</td><td data-label="What I changed">Mark meetings tentative or confirmed, then test whether booking should wait for acceptance.</td><td data-label="Status"><span class="tv-status tv-status-next">Next</span></td></tr>
+</tbody></table></div>
+<p class="tv-note">These revisions have not been re-tested yet.</p>
 </div>
 
 <h3 class="minor">The changes in the prototype</h3>
-<p><b>Finding 1.</b> ① A "Where skills come from" note above the recommendations explains both sources.</p>
+<div class="tv-change"><span class="tv-tag">Finding 1</span><ol class="tv-marks"><li><span class="tv-mark" aria-hidden="true">1</span>A "Where skills come from" note above the recommendations explains both sources.</li></ol></div>
 <div class="pair2"><figure><div class="pair-lbl">Before testing</div><button class="image-expand" type="button" aria-label="Enlarge image: People tab before testing."><img width="744" height="1122" loading="lazy" decoding="async" src="assets/flobrain-hd/testing/people-before.png" alt="People tab before testing."><span class="image-expand-hint" aria-hidden="true">View larger <svg class="link-arrow arrow-right" width="20" height="20" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true"><path d="M4 12H20M20 12L14 6M20 12L14 18" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></span></button></figure><figure><div class="pair-lbl">After testing</div><button class="image-expand" type="button" aria-label="Enlarge image: People tab after testing, with the Where skills come from note marked 1."><img width="744" height="1122" loading="lazy" decoding="async" src="assets/flobrain-hd/testing/people-after-annotated.png" alt="People tab after testing, with the Where skills come from note marked 1."><span class="image-expand-hint" aria-hidden="true">View larger <svg class="link-arrow arrow-right" width="20" height="20" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true"><path d="M4 12H20M20 12L14 6M20 12L14 18" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></span></button></figure></div>
-<p><b>Findings 2 and 3.</b> ① An attendance list shows who accepted and who is pending before anyone books. ② A "How free time is found" box names the calendar sources, date and hour range, time zone and last sync.</p>
+<div class="tv-change"><span class="tv-tag">Findings 2 and 3</span><ol class="tv-marks"><li><span class="tv-mark" aria-hidden="true">1</span>An attendance list shows who accepted and who is pending before anyone books.</li><li><span class="tv-mark" aria-hidden="true">2</span>A "How free time is found" box names the calendar sources, date and hour range, time zone and last sync.</li></ol></div>
 <div class="pair2"><figure><div class="pair-lbl">Before testing</div><button class="image-expand" type="button" aria-label="Enlarge image: Schedule tab before testing."><img width="744" height="1122" loading="lazy" decoding="async" src="assets/flobrain-hd/testing/schedule-before.png" alt="Schedule tab before testing."><span class="image-expand-hint" aria-hidden="true">View larger <svg class="link-arrow arrow-right" width="20" height="20" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true"><path d="M4 12H20M20 12L14 6M20 12L14 18" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></span></button></figure><figure><div class="pair-lbl">After testing</div><button class="image-expand" type="button" aria-label="Enlarge image: Schedule tab after testing, with an attendance list marked 1 and a How free time is found box marked 2."><img width="744" height="1122" loading="lazy" decoding="async" src="assets/flobrain-hd/testing/schedule-after-annotated.png" alt="Schedule tab after testing, with an attendance list marked 1 and a How free time is found box marked 2."><span class="image-expand-hint" aria-hidden="true">View larger <svg class="link-arrow arrow-right" width="20" height="20" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true"><path d="M4 12H20M20 12L14 6M20 12L14 18" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></span></button></figure></div>
 <p class="note">Four informal testers can show usability problems like these. They can't show how much people at a larger company would trust AI recommendations.</p>
 </section>

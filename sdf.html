@@ -42,7 +42,7 @@ header{background:#171717;color:white;border-color:#333}.more{border:1px solid #
 <p>I started with MoodChanger. Its homepage told the product's story inside an embedded Canva presentation, its audience cards (For People, For Athletes, For Pets) were text only, and its calls to action said "Coming Soon," so visitors had no clear next step.</p>
 <figure class="wide">
   <div class="sdf-scroll-preview"><div class="scroll-window" tabindex="0" role="region" aria-label="MoodChanger homepage, March 2026. Scroll inside to explore the whole page."><img src="assets/sdf/screens/moodchanger-march-home-full.jpg" width="1440" height="3600" loading="lazy" decoding="async" alt="The March 2026 MoodChanger homepage from top to bottom: a yellow headline above a large framed area where a slide presentation was embedded, a Challenge section of six text cards, a Solution section of six text cards, and three text-only audience cards for People, Athletes and Pets."></div><span class="scroll-hint" aria-hidden="true">Scroll inside ↓</span></div>
-  <figcaption>MoodChanger in March 2026, rebuilt from the code. The Canva embed can’t load here.</figcaption>
+  <figcaption>MoodChanger in March 2026, rebuilt from its code. The dark box marks where the embedded Canva presentation sat; the presentation itself isn't shown.</figcaption>
 </figure>
 <h3 class="minor">Who did what</h3>
 <ul class="who">
@@ -52,7 +52,7 @@ header{background:#171717;color:white;border-color:#333}.more{border:1px solid #
 </ul>
 </section>
 <section id="responsive" class="story-section"><h2>The pattern audit</h2>
-<p>Before the patterns were reused more widely, our team of three audited 17 UI patterns from the LEVI and Space Ventures Institute websites. The audit reviewed LEVI (Legal &amp; Ethics Ventures Institute) and Space Ventures Institute, while the three sites sharing patterns are MoodChanger, Athletic Performance Intelligence and LEVI. I checked every pattern at tablet and phone widths.</p>
+<p>Before the patterns were reused more widely, our team of three audited 17 UI patterns from the LEVI (Legal &amp; Ethics Ventures Institute) and Space Ventures Institute websites. I checked every pattern at tablet and phone widths.</p>
 <p>The problems I found fell into three groups: font sizes that didn't scale down, extra spacing that pushed content past the screen edge so people had to scroll sideways, and headers that couldn't be fully seen on phones.</p>
 <p>Separately from the audit, I checked my own sites the same way. On Athletic Performance Intelligence at phone width, the text was too large and extra spacing pushed sections past the screen edge, so the page had to be scrolled sideways to read. I reduced the type sizes and spacing for small screens until each section fit the screen width.</p>
 <p>Our audit showed which patterns could be reused as they were and which needed adjusting first. The team agreed to carry the hero, content and call-to-action patterns forward.</p>
@@ -81,7 +81,7 @@ header{background:#171717;color:white;border-color:#333}.more{border:1px solid #
 <h3><span class="decision-number">Decision 2</span>Content broken into short, titled pieces</h3>
 <p class="dec-part"><b>Problem.</b> Content on these sites was often one long block of text or a slide.</p><p class="dec-part"><b>Why it needed to change.</b> Visitors scan a section and pick what interests them; one block gives them nothing to pick from.</p><p class="dec-part"><b>What changed.</b> I broke content into separate pieces, each with its own short title and a few lines, paired with footage or photography where we had it. The pattern took a different form on each site:</p>
 <ul><li><strong>MoodChanger:</strong> the three audience cards became one large video panel with a tab for each audience. Selecting a tab plays that audience's video.</li><li><strong>LEVI:</strong> the three projects under "Robotics, AI &amp; Legal Innovation" went from numbered text blocks to a card carousel set over a full-width image, one project at a time.</li><li><strong>Athletic Performance Intelligence:</strong> the challenge and solution sections are rows of four columns, each with a bold title and short text under a teal rule.</li></ul>
-<p class="dec-part"><b>Remaining risk.</b> The three sites don't share code, so each version of the pattern was built separately, and a change to it has to be made on each site.</p>
+<p class="dec-part"><b>Remaining risk.</b> A change to the pattern has to be made on each site (see <a href="#shared">What the sites share</a>).</p>
 <div class="sdf-wipe" id="sdf-content-comparison" data-sdf-wipe style="--sdf-ratio:2534/1215">
   <figure class="comparison-pin"><div class="comparison-panel">
     <div class="comparison-labels"><span>Before · March</span><span>After</span></div>
@@ -131,7 +131,7 @@ header{background:#171717;color:white;border-color:#333}.more{border:1px solid #
 </section><section id="reflection" class="story-section"><h2>Reflection</h2>
 <div class="refl">
 <div><h3>What worked</h3><p>Defining the patterns as rules (full-width media, short titled pieces, an action that is always reachable) let each site keep its own accent color and layout.</p></div>
-<div><h3>Limitations</h3><p>The sites don't share code, so accidental differences crept in, like button corners, and a spacing fix on one site doesn't reach the others.</p></div>
+<div><h3>Limitations</h3><p>Accidental differences crept in between the sites, like button corners, and a spacing fix on one site doesn't reach the others.</p></div>
 <div><h3>What I would do next</h3><p>Share the foundations first: one file for button styles, the type scale and spacing, with the rules written down. Then decide which structures are worth turning into shared components.</p></div>
 </div>
 </section>
