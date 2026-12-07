@@ -177,11 +177,10 @@ CSS = '''<style id="fb-rebuild">
 .case-hero .meta.meta-6{grid-template-columns:repeat(3,minmax(0,1fr))}
 .case-hero .meta dt{display:block;font-family:var(--case-mono);font-weight:500;font-size:11px;letter-spacing:.06em;text-transform:uppercase;color:#77717f;margin-bottom:6px}
 .case-hero .meta dd{margin:0;color:#3f3b46}
-.arc{list-style:none;margin:34px 0 0;padding:0;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:0;border-top:1px solid var(--case-line)}
+.arc{list-style:none;margin:30px 0 0;padding:0;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:0}
 .arc li{position:relative;padding:16px 22px 0 0;font-size:14px;line-height:1.5;color:#5e5a66}
 .arc li span{display:block;font-family:var(--case-mono);font-size:11px;color:var(--case-accent);margin-bottom:6px}
 .arc li b{display:block;font-size:16px;color:#1c1b1e;font-weight:600;margin-bottom:4px}
-.arc li:not(:last-child)::after{content:"";position:absolute;top:-4px;right:22px;width:7px;height:7px;border-top:1.5px solid #9a93a8;border-right:1.5px solid #9a93a8;transform:rotate(45deg)}
 .case-hero .principle{font-size:clamp(20px,2vw,26px);line-height:1.4;letter-spacing:-.02em;color:#343139;border-left:3px solid var(--case-accent);background:#f1edf9;padding:22px 26px;border-radius:0 8px 8px 0;margin:32px 0 28px}
 .case-hero .principle strong{color:#49398f}
 .scope-note{font-size:13px!important;color:#77717f!important;margin:12px 0 0!important}
@@ -199,9 +198,8 @@ CSS = '''<style id="fb-rebuild">
 .refl{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:28px;margin-top:16px}
 .refl h3{font-family:var(--case-mono);font-weight:500;font-size:11px!important;letter-spacing:.07em;text-transform:uppercase;color:#35323d;margin:0 0 8px!important}
 .refl p{margin:0;font-size:15px;line-height:1.65;color:#55515d}
-@media(min-width:1200px){.story-section figure.bleed{width:calc(100% + 130px)}}@media(min-width:1380px){.story-section figure.bleed{width:calc(100% + 250px)}}
-@media(max-width:900px){.arc{grid-template-columns:repeat(2,minmax(0,1fr));row-gap:18px}.arc li:nth-child(2)::after{display:none}}
-@media(max-width:700px){.case-hero .meta.meta-6,.stats,.refl{grid-template-columns:1fr;gap:20px}.trio{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;gap:14px;padding-bottom:8px}.trio>figure{flex:0 0 72%;scroll-snap-align:start}.sketches,.pair2{grid-template-columns:1fr}.arc{grid-template-columns:1fr}.arc li::after{display:none}}
+@media(max-width:900px){.arc{grid-template-columns:repeat(2,minmax(0,1fr));row-gap:18px}}
+@media(max-width:700px){.case-hero .meta.meta-6,.stats,.refl{grid-template-columns:1fr;gap:20px}.trio{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;gap:14px;padding-bottom:8px}.trio>figure{flex:0 0 72%;scroll-snap-align:start}.sketches,.pair2{grid-template-columns:1fr}.arc{grid-template-columns:1fr}}
 </style>'''
 s = re.sub(r'<style id="fb-rebuild">.*?</style>', '', s, flags=re.S)
 s = s.replace('</head>', CSS + '</head>', 1)
