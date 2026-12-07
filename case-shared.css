@@ -1,0 +1,21 @@
+/* Shared case-study structure (same as the rebuilt FloBrain page).
+   Each case sets --case-accent (from its own CSS) and --case-accent-ink for text on light backgrounds. */
+.case-hero dl.meta.meta-6{grid-template-columns:repeat(3,minmax(0,1fr))}
+.case-hero .meta dt{display:block;font-family:var(--case-mono);font-weight:500;font-size:11px;letter-spacing:.06em;text-transform:uppercase;color:#77717f;margin-bottom:6px}
+.case-hero .meta dd{margin:0;color:#3f3b46}
+.arc{list-style:none;margin:30px 0 0;padding:0;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:0}
+.arc li{position:relative;padding:16px 22px 0 0;font-size:14px;line-height:1.5;color:#5e5a66}
+.arc li span{display:block;font-family:var(--case-mono);font-size:11px;color:var(--case-accent-ink,var(--case-accent));margin-bottom:6px}
+.arc li b{display:block;font-size:16px;color:#1c1b1e;font-weight:600;margin-bottom:4px}
+.case-hero .principle{font-size:clamp(20px,2vw,26px);line-height:1.4;letter-spacing:-.02em;color:#343139;border-left:3px solid var(--case-accent);background:color-mix(in srgb,var(--case-accent) 11%,#fff);padding:22px 26px;border-radius:0 8px 8px 0;margin:32px 0 28px}
+.case-hero .principle strong{color:var(--case-accent-ink,var(--case-accent))}
+.scope-note{font-size:13px!important;color:#77717f!important;margin:12px 0 0!important}
+.story-section h3.minor{font-size:18px;margin:36px 0 10px}
+.who{padding-left:20px}.who li{margin-bottom:8px}
+.dec-part{margin:0 0 12px!important}.dec-part b{color:#1c1b1e}
+.refl{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:28px;margin-top:16px}
+.refl h3{font-family:var(--case-mono);font-weight:500;font-size:11px!important;letter-spacing:.07em;text-transform:uppercase;color:#35323d;margin:0 0 8px!important}
+.refl p{margin:0;font-size:15px;line-height:1.65;color:#55515d}
+.case-list{padding-left:20px}.case-list li{margin-bottom:8px}
+@media(max-width:900px){.arc{grid-template-columns:repeat(2,minmax(0,1fr));row-gap:18px}}
+@media(max-width:700px){.case-hero dl.meta.meta-6,.refl{grid-template-columns:1fr;gap:20px}.arc{grid-template-columns:1fr}}

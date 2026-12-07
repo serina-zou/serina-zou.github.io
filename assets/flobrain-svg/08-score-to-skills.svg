@@ -1,0 +1,84 @@
+<svg class="case-graphic" data-source="assets/flobrain-svg/08-score-to-skills.svg" data-alt="Annotated before and after. Before: Daniel Shaw 94% match and Clara Grant 88% match. After: Clara matches 2 of 3 needed skills with filled chips and a source for each skill; Daniel matches 1 of 3 plus one related skill shown with a dashed outline and not counted." aria-hidden="true" focusable="false" width="1440" height="760" viewBox="0 0 1440 760" fill="none" xmlns="http://www.w3.org/2000/svg">
+<rect width="1440" height="760" rx="28" fill="#FBFAFE"/>
+<text x="60" y="60" font-family="&quot;Geist Mono&quot;, ui-monospace, Menlo, monospace" font-size="12" font-weight="600" fill="#5E5A66" text-anchor="start" letter-spacing="1">DURING THE INTERNSHIP</text>
+<rect x="60" y="80" width="400" height="214" rx="14" fill="#FFFFFF" style="stroke:#E2DDEF;stroke-width:1.5"/>
+<circle cx="100" cy="122" r="20" fill="#E86C7E"/>
+<text x="100" y="127" font-family="Geist, &quot;Helvetica Neue&quot;, Arial, sans-serif" font-size="13" font-weight="600" fill="#FFFFFF" text-anchor="middle" >DS</text>
+<text x="132" y="118" font-family="Geist, &quot;Helvetica Neue&quot;, Arial, sans-serif" font-size="17" font-weight="600" fill="#1C1B1E" text-anchor="start" >Daniel Shaw</text>
+<text x="132" y="138" font-family="Geist, &quot;Helvetica Neue&quot;, Arial, sans-serif" font-size="13" font-weight="400" fill="#5E5A66" text-anchor="start" >Brand &amp; Motion</text>
+<text x="440" y="116" font-family="Geist, &quot;Helvetica Neue&quot;, Arial, sans-serif" font-size="24" font-weight="700" fill="#7661E9" text-anchor="end" >94%</text>
+<text x="440" y="134" font-family="Geist, &quot;Helvetica Neue&quot;, Arial, sans-serif" font-size="12" font-weight="400" fill="#8A8592" text-anchor="end" >match</text>
+<rect x="80" y="148" width="360" height="56" rx="8" fill="#F6F4FB"/>
+<text x="94" y="171" font-family="Geist, &quot;Helvetica Neue&quot;, Arial, sans-serif" font-size="13" font-weight="400" fill="#3B3742" text-anchor="start" >Recommended because he knows Motion and After</text>
+<text x="94" y="190" font-family="Geist, &quot;Helvetica Neue&quot;, Arial, sans-serif" font-size="13" font-weight="400" fill="#3B3742" text-anchor="start" >Effects, and built the Podcast Opening Clip last sprint.</text>
+<rect x="80" y="216" width="58" height="26" rx="6" fill="#FFFFFF" style="stroke:#E2DDEF;stroke-width:1.2"/><text x="88" y="233.5" font-family="Geist, &quot;Helvetica Neue&quot;, Arial, sans-serif" font-size="12.5" font-weight="500" fill="#5E5A66" text-anchor="start" >Motion</text>
+<rect x="145.6" y="216" width="111" height="26" rx="6" fill="#FFFFFF" style="stroke:#E2DDEF;stroke-width:1.2"/><text x="153.6" y="233.5" font-family="Geist, &quot;Helvetica Neue&quot;, Arial, sans-serif" font-size="12.5" font-weight="500" fill="#5E5A66" text-anchor="start" >After Effects</text>
+<rect x="264.4" y="216" width="50" height="26" rx="6" fill="#FFFFFF" style="stroke:#E2DDEF;stroke-width:1.2"/><text x="272.4" y="233.5" font-family="Geist, &quot;Helvetica Neue&quot;, Arial, sans-serif" font-size="12.5" font-weight="500" fill="#5E5A66" text-anchor="start" >Brand</text>
+<text x="80" y="270" font-family="Geist, &quot;Helvetica Neue&quot;, Arial, sans-serif" font-size="12" font-weight="400" fill="#8A8592" text-anchor="start" >Away until 1 PM · 2 active tasks</text>
+<rect x="60" y="310" width="400" height="130" rx="14" fill="#FFFFFF" style="stroke:#E2DDEF;stroke-width:1.5"/>
+<circle cx="100" cy="352" r="20" fill="#5FC9B0"/>
+<text x="100" y="357" font-family="Geist, &quot;Helvetica Neue&quot;, Arial, sans-serif" font-size="13" font-weight="600" fill="#FFFFFF" text-anchor="middle" >CG</text>
+<text x="132" y="348" font-family="Geist, &quot;Helvetica Neue&quot;, Arial, sans-serif" font-size="17" font-weight="600" fill="#1C1B1E" text-anchor="start" >Clara Grant</text>
+<text x="132" y="368" font-family="Geist, &quot;Helvetica Neue&quot;, Arial, sans-serif" font-size="13" font-weight="400" fill="#5E5A66" text-anchor="start" >UX Engineer</text>
+<text x="440" y="346" font-family="Geist, &quot;Helvetica Neue&quot;, Arial, sans-serif" font-size="24" font-weight="700" fill="#7661E9" text-anchor="end" >88%</text>
+<text x="440" y="364" font-family="Geist, &quot;Helvetica Neue&quot;, Arial, sans-serif" font-size="12" font-weight="400" fill="#8A8592" text-anchor="end" >match</text>
+<rect x="80" y="382" width="360" height="38" rx="8" fill="#F6F4FB"/>
+<text x="94" y="406" font-family="Geist, &quot;Helvetica Neue&quot;, Arial, sans-serif" font-size="13" font-weight="400" fill="#3B3742" text-anchor="start" >Recommended because she runs UX Research and led…</text>
+<path d="M452 112 C 500 112, 500 180, 520 180" stroke="#9B4A3F" stroke-width="1.5" fill="none" stroke-dasharray="4 4"/>
+<text x="528" y="172" font-family="Geist, &quot;Helvetica Neue&quot;, Arial, sans-serif" font-size="15" font-weight="600" fill="#9B4A3F" text-anchor="start" >What does 94% mean?</text>
+<text x="528" y="192" font-family="Geist, &quot;Helvetica Neue&quot;, Arial, sans-serif" font-size="13" font-weight="400" fill="#3B3742" text-anchor="start" >A precise number made the AI look</text>
+<text x="528" y="210" font-family="Geist, &quot;Helvetica Neue&quot;, Arial, sans-serif" font-size="13" font-weight="400" fill="#3B3742" text-anchor="start" >more certain than it was, and gave</text>
+<text x="528" y="228" font-family="Geist, &quot;Helvetica Neue&quot;, Arial, sans-serif" font-size="13" font-weight="400" fill="#3B3742" text-anchor="start" >people nothing to check.</text>
+<path d="M780 300 H 850 M842 292 L850 300 L842 308" stroke="#1C1B1E" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+<text x="900" y="60" font-family="&quot;Geist Mono&quot;, ui-monospace, Menlo, monospace" font-size="12" font-weight="600" fill="#7661E9" text-anchor="start" letter-spacing="1">AFTER MY REVIEW</text>
+<rect x="900" y="80" width="400" height="316" rx="14" fill="#FFFFFF" style="stroke:#E2DDEF;stroke-width:1.5"/>
+<circle cx="940" cy="122" r="20" fill="#5FC9B0"/>
+<text x="940" y="127" font-family="Geist, &quot;Helvetica Neue&quot;, Arial, sans-serif" font-size="13" font-weight="600" fill="#FFFFFF" text-anchor="middle" >CG</text>
+<text x="972" y="118" font-family="Geist, &quot;Helvetica Neue&quot;, Arial, sans-serif" font-size="17" font-weight="600" fill="#1C1B1E" text-anchor="start" >Clara Grant</text>
+<text x="972" y="138" font-family="Geist, &quot;Helvetica Neue&quot;, Arial, sans-serif" font-size="13" font-weight="400" fill="#5E5A66" text-anchor="start" >UX Engineer</text>
+<circle cx="926" cy="172" r="4.5" fill="#7661E9"/>
+<circle cx="939" cy="172" r="4.5" fill="#7661E9"/>
+<circle cx="952" cy="172" r="4.5" fill="#E3E0EE"/>
+<text x="972" y="177" font-family="Geist, &quot;Helvetica Neue&quot;, Arial, sans-serif" font-size="14" font-weight="400" fill="#1C1B1E" text-anchor="start" >Matches 2 of 3 skills this project needs</text>
+<circle cx="1328" cy="172" r="12" fill="#7661E9"/><text x="1328" y="176.5" font-family="Geist, &quot;Helvetica Neue&quot;, Arial, sans-serif" font-size="12" font-weight="700" fill="#FFFFFF" text-anchor="middle" >1</text>
+<rect x="920" y="194" width="360" height="40" rx="8" fill="#F6F4FB"/>
+<text x="934" y="219" font-family="Geist, &quot;Helvetica Neue&quot;, Arial, sans-serif" font-size="13" font-weight="400" fill="#3B3742" text-anchor="start" >Recommended because she runs UX Research and led…</text>
+<rect x="920" y="248" width="96" height="26" rx="6" fill="#EEEAFC"/><text x="928" y="265.5" font-family="Geist, &quot;Helvetica Neue&quot;, Arial, sans-serif" font-size="12.5" font-weight="500" fill="#49398F" text-anchor="start" >UX Research</text>
+<rect x="1023.6" y="248" width="96" height="26" rx="6" fill="#EEEAFC"/><text x="1031.6" y="265.5" font-family="Geist, &quot;Helvetica Neue&quot;, Arial, sans-serif" font-size="12.5" font-weight="500" fill="#49398F" text-anchor="start" >Copywriting</text>
+<rect x="1127.2" y="248" width="50" height="26" rx="6" fill="#FFFFFF" style="stroke:#E2DDEF;stroke-width:1.2"/><text x="1135.2" y="265.5" font-family="Geist, &quot;Helvetica Neue&quot;, Arial, sans-serif" font-size="12.5" font-weight="500" fill="#5E5A66" text-anchor="start" >Figma</text>
+<rect x="1185.2" y="248" width="73" height="26" rx="6" fill="#FFFFFF" style="stroke:#E2DDEF;stroke-width:1.2"/><text x="1193.2" y="265.5" font-family="Geist, &quot;Helvetica Neue&quot;, Arial, sans-serif" font-size="12.5" font-weight="500" fill="#5E5A66" text-anchor="start" >HTML/CSS</text>
+<circle cx="1328" cy="261" r="12" fill="#7661E9"/><text x="1328" y="265.5" font-family="Geist, &quot;Helvetica Neue&quot;, Arial, sans-serif" font-size="12" font-weight="700" fill="#FFFFFF" text-anchor="middle" >2</text>
+<text x="920" y="306" font-family="Geist, &quot;Helvetica Neue&quot;, Arial, sans-serif" font-size="12.5" font-weight="600" fill="#3B3742" text-anchor="start" >✎  Listed by Clara</text>
+<text x="1050" y="306" font-family="Geist, &quot;Helvetica Neue&quot;, Arial, sans-serif" font-size="12.5" font-weight="400" fill="#8A8592" text-anchor="start" >UX Research, Figma, HTML/CSS</text>
+<text x="920" y="330" font-family="Geist, &quot;Helvetica Neue&quot;, Arial, sans-serif" font-size="12.5" font-weight="600" fill="#3B3742" text-anchor="start" >↳  From 2 projects</text>
+<text x="1050" y="330" font-family="Geist, &quot;Helvetica Neue&quot;, Arial, sans-serif" font-size="12.5" font-weight="400" fill="#8A8592" text-anchor="start" >MoodChanger, FloBrain V2 · Copywriting</text>
+<circle cx="1328" cy="318" r="12" fill="#7661E9"/><text x="1328" y="322.5" font-family="Geist, &quot;Helvetica Neue&quot;, Arial, sans-serif" font-size="12" font-weight="700" fill="#FFFFFF" text-anchor="middle" >3</text>
+<text x="920" y="372" font-family="Geist, &quot;Helvetica Neue&quot;, Arial, sans-serif" font-size="12" font-weight="400" fill="#8A8592" text-anchor="start" >Online · 3 active tasks</text>
+<rect x="900" y="414" width="400" height="196" rx="14" fill="#FFFFFF" style="stroke:#E2DDEF;stroke-width:1.5"/>
+<circle cx="940" cy="456" r="20" fill="#E86C7E"/>
+<text x="940" y="461" font-family="Geist, &quot;Helvetica Neue&quot;, Arial, sans-serif" font-size="13" font-weight="600" fill="#FFFFFF" text-anchor="middle" >DS</text>
+<text x="972" y="452" font-family="Geist, &quot;Helvetica Neue&quot;, Arial, sans-serif" font-size="17" font-weight="600" fill="#1C1B1E" text-anchor="start" >Daniel Shaw</text>
+<text x="972" y="472" font-family="Geist, &quot;Helvetica Neue&quot;, Arial, sans-serif" font-size="13" font-weight="400" fill="#5E5A66" text-anchor="start" >Brand &amp; Motion</text>
+<circle cx="926" cy="506" r="4.5" fill="#7661E9"/>
+<circle cx="939" cy="506" r="4.5" fill="#E3E0EE"/>
+<circle cx="952" cy="506" r="4.5" fill="#E3E0EE"/>
+<text x="972" y="511" font-family="Geist, &quot;Helvetica Neue&quot;, Arial, sans-serif" font-size="14" font-weight="400" fill="#1C1B1E" text-anchor="start" >Matches 1 of 3 skills</text>
+<text x="1122" y="511" font-family="Geist, &quot;Helvetica Neue&quot;, Arial, sans-serif" font-size="12" font-weight="400" fill="#8A8592" text-anchor="start" >+1 related</text>
+<rect x="920" y="530" width="58" height="26" rx="6" fill="#EEEAFC"/><text x="928" y="547.5" font-family="Geist, &quot;Helvetica Neue&quot;, Arial, sans-serif" font-size="12.5" font-weight="500" fill="#49398F" text-anchor="start" >Motion</text>
+<rect x="985.6" y="530" width="155" height="26" rx="6" fill="#FFFFFF" style="stroke:#7661E9;stroke-width:1.2;stroke-dasharray:4 3"/><text x="993.6" y="547.5" font-family="Geist, &quot;Helvetica Neue&quot;, Arial, sans-serif" font-size="12.5" font-weight="500" fill="#49398F" text-anchor="start" >After Effects</text><rect x="1090" y="536" width="44" height="14" rx="3" fill="#F1F0F4"/><text x="1112.4" y="546.5" font-family="&quot;Geist Mono&quot;, ui-monospace, Menlo, monospace" font-size="8.5" font-weight="600" fill="#5E5A66" text-anchor="middle" >RELATED</text>
+<rect x="1148.4" y="530" width="50" height="26" rx="6" fill="#FFFFFF" style="stroke:#E2DDEF;stroke-width:1.2"/><text x="1156.4" y="547.5" font-family="Geist, &quot;Helvetica Neue&quot;, Arial, sans-serif" font-size="12.5" font-weight="500" fill="#5E5A66" text-anchor="start" >Brand</text>
+<circle cx="1328" cy="543" r="12" fill="#7661E9"/><text x="1328" y="547.5" font-family="Geist, &quot;Helvetica Neue&quot;, Arial, sans-serif" font-size="12" font-weight="700" fill="#FFFFFF" text-anchor="middle" >4</text>
+<text x="920" y="586" font-family="Geist, &quot;Helvetica Neue&quot;, Arial, sans-serif" font-size="12" font-weight="400" fill="#8A8592" text-anchor="start" >Away until 1 PM · 2 active tasks</text>
+<circle cx="912" cy="641" r="12" fill="#7661E9"/><text x="912" y="645.5" font-family="Geist, &quot;Helvetica Neue&quot;, Arial, sans-serif" font-size="12" font-weight="700" fill="#FFFFFF" text-anchor="middle" >1</text>
+<text x="932" y="646" font-family="Geist, &quot;Helvetica Neue&quot;, Arial, sans-serif" font-size="13" font-weight="400" fill="#3B3742" text-anchor="start" >A count of the project’s needed skills, not a score.</text>
+<circle cx="912" cy="667" r="12" fill="#7661E9"/><text x="912" y="671.5" font-family="Geist, &quot;Helvetica Neue&quot;, Arial, sans-serif" font-size="12" font-weight="700" fill="#FFFFFF" text-anchor="middle" >2</text>
+<text x="932" y="672" font-family="Geist, &quot;Helvetica Neue&quot;, Arial, sans-serif" font-size="13" font-weight="400" fill="#3B3742" text-anchor="start" >Only exact matches count (filled chips).</text>
+<circle cx="912" cy="693" r="12" fill="#7661E9"/><text x="912" y="697.5" font-family="Geist, &quot;Helvetica Neue&quot;, Arial, sans-serif" font-size="12" font-weight="700" fill="#FFFFFF" text-anchor="middle" >3</text>
+<text x="932" y="698" font-family="Geist, &quot;Helvetica Neue&quot;, Arial, sans-serif" font-size="13" font-weight="400" fill="#3B3742" text-anchor="start" >Each skill shows its source: listed by the person, or inferred from past projects.</text>
+<circle cx="912" cy="719" r="12" fill="#7661E9"/><text x="912" y="723.5" font-family="Geist, &quot;Helvetica Neue&quot;, Arial, sans-serif" font-size="12" font-weight="700" fill="#FFFFFF" text-anchor="middle" >4</text>
+<text x="932" y="724" font-family="Geist, &quot;Helvetica Neue&quot;, Arial, sans-serif" font-size="13" font-weight="400" fill="#3B3742" text-anchor="start" >A related skill is shown with a dashed outline but kept out of the count.</text>
+<text x="60" y="480" font-family="Geist, &quot;Helvetica Neue&quot;, Arial, sans-serif" font-size="13" font-weight="600" fill="#1C1B1E" text-anchor="start" >Still open</text>
+<text x="60" y="502" font-family="Geist, &quot;Helvetica Neue&quot;, Arial, sans-serif" font-size="13" font-weight="400" fill="#3B3742" text-anchor="start" >The count treats every skill as equally important</text>
+<text x="60" y="522" font-family="Geist, &quot;Helvetica Neue&quot;, Arial, sans-serif" font-size="13" font-weight="400" fill="#3B3742" text-anchor="start" >and ignores timing, so availability and workload</text>
+<text x="60" y="542" font-family="Geist, &quot;Helvetica Neue&quot;, Arial, sans-serif" font-size="13" font-weight="400" fill="#3B3742" text-anchor="start" >stay on the card.</text>
+</svg>

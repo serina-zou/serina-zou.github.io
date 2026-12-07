@@ -1,0 +1,51 @@
+<svg class="case-graphic" data-source="assets/flobrain-svg/10-schedule-after-testing.svg" data-alt="Simplified Schedule panel after testing: an attendance list marks each invitee as accepted or pending before booking, and a box explains how free time is found: calendar sources, date and hour range, time zone and last sync." aria-hidden="true" focusable="false" width="1440" height="600" viewBox="0 0 1440 600" fill="none" xmlns="http://www.w3.org/2000/svg">
+<rect width="1440" height="600" rx="28" fill="#FBFAFE"/>
+<rect x="60" y="40" width="460" height="520" rx="16" fill="#FFFFFF" style="stroke:#E2DDEF;stroke-width:1.5"/>
+<text x="84" y="80" font-family="&quot;Geist Mono&quot;, ui-monospace, Menlo, monospace" font-size="11" font-weight="600" fill="#5E5A66" text-anchor="start" letter-spacing="1">FINDING A TIME FOR</text>
+<text x="84" y="108" font-family="Geist, &quot;Helvetica Neue&quot;, Arial, sans-serif" font-size="18" font-weight="600" fill="#1C1B1E" text-anchor="start" >Design Meeting</text>
+<text x="84" y="130" font-family="Geist, &quot;Helvetica Neue&quot;, Arial, sans-serif" font-size="13" font-weight="400" fill="#5E5A66" text-anchor="start" >45 min · 5 people · this week</text>
+<rect x="80" y="156" width="420" height="190" rx="12" fill="#FFFFFF" style="stroke:#7661E9;stroke-width:2"/>
+<text x="96" y="184" font-family="&quot;Geist Mono&quot;, ui-monospace, Menlo, monospace" font-size="11" font-weight="600" fill="#49398F" text-anchor="start" letter-spacing="1">ATTENDANCE</text>
+<text x="484" y="184" font-family="Geist, &quot;Helvetica Neue&quot;, Arial, sans-serif" font-size="12" font-weight="400" fill="#8A8592" text-anchor="end" >accepted and pending</text>
+<circle cx="106" cy="203" r="8" fill="#E3E0EE"/>
+<text x="122" y="208" font-family="Geist, &quot;Helvetica Neue&quot;, Arial, sans-serif" font-size="13.5" font-weight="500" fill="#1C1B1E" text-anchor="start" >You</text>
+<rect x="400" y="192" width="84" height="20" rx="10" fill="#F1F0F4"/><text x="442" y="206" font-family="&quot;Geist Mono&quot;, ui-monospace, Menlo, monospace" font-size="9.5" font-weight="600" fill="#5E5A66" text-anchor="middle" >ORGANIZER</text>
+<circle cx="106" cy="230" r="8" fill="#E3E0EE"/>
+<text x="122" y="235" font-family="Geist, &quot;Helvetica Neue&quot;, Arial, sans-serif" font-size="13.5" font-weight="500" fill="#1C1B1E" text-anchor="start" >Teammate A</text>
+<rect x="400" y="219" width="84" height="20" rx="10" fill="#E3F4EA"/><text x="442" y="233" font-family="&quot;Geist Mono&quot;, ui-monospace, Menlo, monospace" font-size="9.5" font-weight="600" fill="#2F7A4F" text-anchor="middle" >ACCEPTED</text>
+<circle cx="106" cy="257" r="8" fill="#E3E0EE"/>
+<text x="122" y="262" font-family="Geist, &quot;Helvetica Neue&quot;, Arial, sans-serif" font-size="13.5" font-weight="500" fill="#1C1B1E" text-anchor="start" >Teammate B</text>
+<rect x="400" y="246" width="84" height="20" rx="10" fill="#FFF3DC"/><text x="442" y="260" font-family="&quot;Geist Mono&quot;, ui-monospace, Menlo, monospace" font-size="9.5" font-weight="600" fill="#97660F" text-anchor="middle" >PENDING</text>
+<circle cx="106" cy="284" r="8" fill="#E3E0EE"/>
+<text x="122" y="289" font-family="Geist, &quot;Helvetica Neue&quot;, Arial, sans-serif" font-size="13.5" font-weight="500" fill="#1C1B1E" text-anchor="start" >Teammate C</text>
+<rect x="400" y="273" width="84" height="20" rx="10" fill="#E3F4EA"/><text x="442" y="287" font-family="&quot;Geist Mono&quot;, ui-monospace, Menlo, monospace" font-size="9.5" font-weight="600" fill="#2F7A4F" text-anchor="middle" >ACCEPTED</text>
+<circle cx="106" cy="311" r="8" fill="#E3E0EE"/>
+<text x="122" y="316" font-family="Geist, &quot;Helvetica Neue&quot;, Arial, sans-serif" font-size="13.5" font-weight="500" fill="#1C1B1E" text-anchor="start" >Teammate D</text>
+<rect x="400" y="300" width="84" height="20" rx="10" fill="#FFF3DC"/><text x="442" y="314" font-family="&quot;Geist Mono&quot;, ui-monospace, Menlo, monospace" font-size="9.5" font-weight="600" fill="#97660F" text-anchor="middle" >PENDING</text>
+<circle cx="500" cy="156" r="12" fill="#7661E9"/><text x="500" y="160.5" font-family="Geist, &quot;Helvetica Neue&quot;, Arial, sans-serif" font-size="12" font-weight="700" fill="#FFFFFF" text-anchor="middle" >1</text>
+<rect x="80" y="366" width="420" height="150" rx="12" fill="#FFFFFF" style="stroke:#7661E9;stroke-width:2"/>
+<text x="96" y="394" font-family="&quot;Geist Mono&quot;, ui-monospace, Menlo, monospace" font-size="11" font-weight="600" fill="#49398F" text-anchor="start" letter-spacing="1">HOW FREE TIME IS FOUND</text>
+<text x="96" y="422" font-family="Geist, &quot;Helvetica Neue&quot;, Arial, sans-serif" font-size="13" font-weight="600" fill="#3B3742" text-anchor="start" >Sources</text>
+<text x="190" y="422" font-family="Geist, &quot;Helvetica Neue&quot;, Arial, sans-serif" font-size="13" font-weight="400" fill="#5E5A66" text-anchor="start" >Each person’s connected calendar</text>
+<text x="96" y="446" font-family="Geist, &quot;Helvetica Neue&quot;, Arial, sans-serif" font-size="13" font-weight="600" fill="#3B3742" text-anchor="start" >Range</text>
+<text x="190" y="446" font-family="Geist, &quot;Helvetica Neue&quot;, Arial, sans-serif" font-size="13" font-weight="400" fill="#5E5A66" text-anchor="start" >Date range and working hours searched</text>
+<text x="96" y="470" font-family="Geist, &quot;Helvetica Neue&quot;, Arial, sans-serif" font-size="13" font-weight="600" fill="#3B3742" text-anchor="start" >Time zone</text>
+<text x="190" y="470" font-family="Geist, &quot;Helvetica Neue&quot;, Arial, sans-serif" font-size="13" font-weight="400" fill="#5E5A66" text-anchor="start" >Shown in your time zone</text>
+<text x="96" y="494" font-family="Geist, &quot;Helvetica Neue&quot;, Arial, sans-serif" font-size="13" font-weight="600" fill="#3B3742" text-anchor="start" >Updated</text>
+<text x="190" y="494" font-family="Geist, &quot;Helvetica Neue&quot;, Arial, sans-serif" font-size="13" font-weight="400" fill="#5E5A66" text-anchor="start" >When calendars last synced</text>
+<circle cx="500" cy="366" r="12" fill="#7661E9"/><text x="500" y="370.5" font-family="Geist, &quot;Helvetica Neue&quot;, Arial, sans-serif" font-size="12" font-weight="700" fill="#FFFFFF" text-anchor="middle" >2</text>
+<text x="600" y="90" font-family="&quot;Geist Mono&quot;, ui-monospace, Menlo, monospace" font-size="12" font-weight="600" fill="#7661E9" text-anchor="start" letter-spacing="1">WHAT CHANGED AFTER TESTING</text>
+<circle cx="612" cy="135" r="12" fill="#7661E9"/><text x="612" y="139.5" font-family="Geist, &quot;Helvetica Neue&quot;, Arial, sans-serif" font-size="12" font-weight="700" fill="#FFFFFF" text-anchor="middle" >1</text>
+<text x="634" y="140" font-family="Geist, &quot;Helvetica Neue&quot;, Arial, sans-serif" font-size="18" font-weight="600" fill="#1C1B1E" text-anchor="start" >Attendance list</text>
+<text x="634" y="168" font-family="Geist, &quot;Helvetica Neue&quot;, Arial, sans-serif" font-size="14" font-weight="400" fill="#3B3742" text-anchor="start" >Shows who has accepted and who is still pending,</text>
+<text x="634" y="190" font-family="Geist, &quot;Helvetica Neue&quot;, Arial, sans-serif" font-size="14" font-weight="400" fill="#3B3742" text-anchor="start" >before anyone presses Book. Answers “should I wait</text>
+<text x="634" y="212" font-family="Geist, &quot;Helvetica Neue&quot;, Arial, sans-serif" font-size="14" font-weight="400" fill="#3B3742" text-anchor="start" >for teammates to accept?” (Finding 2).</text>
+<circle cx="612" cy="285" r="12" fill="#7661E9"/><text x="612" y="289.5" font-family="Geist, &quot;Helvetica Neue&quot;, Arial, sans-serif" font-size="12" font-weight="700" fill="#FFFFFF" text-anchor="middle" >2</text>
+<text x="634" y="290" font-family="Geist, &quot;Helvetica Neue&quot;, Arial, sans-serif" font-size="18" font-weight="600" fill="#1C1B1E" text-anchor="start" >How free time is found</text>
+<text x="634" y="318" font-family="Geist, &quot;Helvetica Neue&quot;, Arial, sans-serif" font-size="14" font-weight="400" fill="#3B3742" text-anchor="start" >Names the calendar sources, the date and hour range,</text>
+<text x="634" y="340" font-family="Geist, &quot;Helvetica Neue&quot;, Arial, sans-serif" font-size="14" font-weight="400" fill="#3B3742" text-anchor="start" >the time zone, and when calendars last synced.</text>
+<text x="634" y="362" font-family="Geist, &quot;Helvetica Neue&quot;, Arial, sans-serif" font-size="14" font-weight="400" fill="#3B3742" text-anchor="start" >Answers “where does availability come from?” (Finding 3).</text>
+<text x="600" y="470" font-family="Geist, &quot;Helvetica Neue&quot;, Arial, sans-serif" font-size="13" font-weight="400" fill="#5E5A66" text-anchor="start" >Unchanged: three suggested times, the earliest all-free slot marked</text>
+<text x="600" y="490" font-family="Geist, &quot;Helvetica Neue&quot;, Arial, sans-serif" font-size="13" font-weight="400" fill="#5E5A66" text-anchor="start" >Best, and nothing is booked until a person presses Book.</text>
+<text x="600" y="540" font-family="&quot;Geist Mono&quot;, ui-monospace, Menlo, monospace" font-size="12" font-weight="400" fill="#8A8592" text-anchor="start" >Simplified diagram of the revised panel. Names replaced with placeholders.</text>
+</svg>

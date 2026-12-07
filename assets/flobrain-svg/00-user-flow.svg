@@ -1,0 +1,42 @@
+<svg class="case-graphic" data-source="assets/flobrain-svg/00-user-flow.svg" data-alt="User flow from I have a project to we have a kickoff. AI recommends teammates, finds shared times and drafts an outline; each suggestion drops to a step where a person invites teammates, books the kickoff and adds chosen tasks." aria-hidden="true" focusable="false" width="1440" height="540" viewBox="0 0 1440 540" fill="none" xmlns="http://www.w3.org/2000/svg">
+<rect width="1440" height="540" rx="28" fill="#FBFAFE"/>
+<rect x="24" y="24" width="1392" height="200" rx="16" fill="#F4F1FB" style="stroke:#B9AEF5;stroke-width:1.5;stroke-dasharray:7 6"/>
+<text x="48" y="56" font-family="&quot;Geist Mono&quot;, ui-monospace, Menlo, monospace" font-size="12" font-weight="500" fill="#5A48C8" text-anchor="start" letter-spacing="1">AI PREPARES</text>
+<rect x="24" y="256" width="1392" height="200" rx="16" fill="#FFFFFF" style="stroke:#E2DDEF;stroke-width:1.5"/>
+<text x="48" y="288" font-family="&quot;Geist Mono&quot;, ui-monospace, Menlo, monospace" font-size="12" font-weight="500" fill="#5E5A66" text-anchor="start" letter-spacing="1">PEOPLE COMMIT</text>
+<path data-arrow-reveal="M414.0 174V316" d="M414.0 176V314" style="stroke:#7661E9;stroke-width:2;stroke-dasharray:6 6"/>
+<path data-arrow-reveal="M734.0 174V316" d="M734.0 176V314" style="stroke:#7661E9;stroke-width:2;stroke-dasharray:6 6"/>
+<path data-arrow-reveal="M1054.0 174V316" d="M1054.0 176V314" style="stroke:#7661E9;stroke-width:2;stroke-dasharray:6 6"/>
+<rect x="304" y="74" width="220" height="100" rx="10" fill="#FFFFFF" style="stroke:#7661E9;stroke-width:1.5;stroke-dasharray:6 5"/>
+<text x="320" y="106" font-family="Geist, &quot;Helvetica Neue&quot;, Arial, sans-serif" font-size="16" font-weight="600" fill="#1C1B1E" text-anchor="start" >Recommend teammates</text>
+<text x="320" y="130" font-family="Geist, &quot;Helvetica Neue&quot;, Arial, sans-serif" font-size="13" font-weight="400" fill="#5E5A66" text-anchor="start" >by the skills the project needs</text>
+<rect x="624" y="74" width="220" height="100" rx="10" fill="#FFFFFF" style="stroke:#7661E9;stroke-width:1.5;stroke-dasharray:6 5"/>
+<text x="640" y="106" font-family="Geist, &quot;Helvetica Neue&quot;, Arial, sans-serif" font-size="16" font-weight="600" fill="#1C1B1E" text-anchor="start" >Find shared times</text>
+<text x="640" y="130" font-family="Geist, &quot;Helvetica Neue&quot;, Arial, sans-serif" font-size="13" font-weight="400" fill="#5E5A66" text-anchor="start" >slots when everyone is free</text>
+<rect x="944" y="74" width="220" height="100" rx="10" fill="#FFFFFF" style="stroke:#7661E9;stroke-width:1.5;stroke-dasharray:6 5"/>
+<text x="960" y="106" font-family="Geist, &quot;Helvetica Neue&quot;, Arial, sans-serif" font-size="16" font-weight="600" fill="#1C1B1E" text-anchor="start" >Draft an outline</text>
+<text x="960" y="130" font-family="Geist, &quot;Helvetica Neue&quot;, Arial, sans-serif" font-size="13" font-weight="400" fill="#5E5A66" text-anchor="start" >phases and tasks from the brief</text>
+<rect x="48" y="328" width="156" height="76" rx="38" fill="#FFFFFF" style="stroke:#1C1B1E;stroke-width:2"/>
+<text x="126" y="371" font-family="Geist, &quot;Helvetica Neue&quot;, Arial, sans-serif" font-size="15" font-weight="600" fill="#1C1B1E" text-anchor="middle" >“I have a project”</text>
+<rect x="304" y="316" width="220" height="100" rx="10" fill="#FFFFFF" style="stroke:#1C1B1E;stroke-width:2"/>
+<text x="320" y="348" font-family="Geist, &quot;Helvetica Neue&quot;, Arial, sans-serif" font-size="16" font-weight="600" fill="#1C1B1E" text-anchor="start" >Invite teammates</text>
+<text x="320" y="372" font-family="Geist, &quot;Helvetica Neue&quot;, Arial, sans-serif" font-size="13" font-weight="400" fill="#5E5A66" text-anchor="start" >the person chooses who</text>
+<rect x="624" y="316" width="220" height="100" rx="10" fill="#FFFFFF" style="stroke:#1C1B1E;stroke-width:2"/>
+<text x="640" y="348" font-family="Geist, &quot;Helvetica Neue&quot;, Arial, sans-serif" font-size="16" font-weight="600" fill="#1C1B1E" text-anchor="start" >Book the kickoff</text>
+<text x="640" y="372" font-family="Geist, &quot;Helvetica Neue&quot;, Arial, sans-serif" font-size="13" font-weight="400" fill="#5E5A66" text-anchor="start" >nothing is booked until “Book”</text>
+<rect x="944" y="316" width="220" height="100" rx="10" fill="#FFFFFF" style="stroke:#1C1B1E;stroke-width:2"/>
+<text x="960" y="348" font-family="Geist, &quot;Helvetica Neue&quot;, Arial, sans-serif" font-size="16" font-weight="600" fill="#1C1B1E" text-anchor="start" >Add chosen tasks</text>
+<text x="960" y="372" font-family="Geist, &quot;Helvetica Neue&quot;, Arial, sans-serif" font-size="13" font-weight="400" fill="#5E5A66" text-anchor="start" >switch off what doesn’t fit</text>
+<rect x="1264" y="328" width="136" height="76" rx="38" fill="#1C1B1E"/>
+<text x="1332" y="362" font-family="Geist, &quot;Helvetica Neue&quot;, Arial, sans-serif" font-size="15" font-weight="600" fill="#FFFFFF" text-anchor="middle" >“We have</text>
+<text x="1332" y="381" font-family="Geist, &quot;Helvetica Neue&quot;, Arial, sans-serif" font-size="15" font-weight="600" fill="#FFFFFF" text-anchor="middle" >a kickoff”</text>
+<path d="M206 366H300M292 358L300 366L292 374" stroke="#1C1B1E" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M526 366H620M612 358L620 366L612 374" stroke="#1C1B1E" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M846 366H940M932 358L940 366L932 374" stroke="#1C1B1E" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M1166 366H1260M1252 358L1260 366L1252 374" stroke="#1C1B1E" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="24" y="486" width="30" height="20" rx="4" fill="#FFFFFF" style="stroke:#7661E9;stroke-width:1.5;stroke-dasharray:5 4"/>
+<text x="64" y="501" font-family="Geist, &quot;Helvetica Neue&quot;, Arial, sans-serif" font-size="14" font-weight="400" fill="#3B3742" text-anchor="start" >AI suggestion: only a draft</text>
+<rect x="284" y="486" width="30" height="20" rx="4" fill="#FFFFFF" style="stroke:#1C1B1E;stroke-width:2"/>
+<text x="324" y="501" font-family="Geist, &quot;Helvetica Neue&quot;, Arial, sans-serif" font-size="14" font-weight="400" fill="#3B3742" text-anchor="start" >A person confirms it</text>
+<text x="524" y="501" font-family="Geist, &quot;Helvetica Neue&quot;, Arial, sans-serif" font-size="14" font-weight="600" fill="#1C1B1E" text-anchor="start" >Rule: a suggestion is never a commitment until a person confirms it.</text>
+</svg>

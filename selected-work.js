@@ -5,7 +5,7 @@
  function sync(preview){
   const video=preview.querySelector('video');if(!video)return;
   const row=preview.closest('.work-row');
-  const active=!hoverDevice.matches||row.matches(':hover')||row.matches(':focus-within');
+  const active=true;
   if(active&&preview.dataset.visible==='true'&&preview.dataset.paused!=='true'&&!document.hidden)video.play().catch(()=>{});else video.pause();
  }
  const observer=new IntersectionObserver(entries=>entries.forEach(entry=>{entry.target.dataset.visible=String(entry.isIntersecting);sync(entry.target);}),{threshold:.15});
