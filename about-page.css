@@ -34,3 +34,9 @@
 .about-photo:focus-visible figcaption{opacity:1;visibility:visible;transform:none}
 @media(hover:hover){.about-photo:hover figcaption{opacity:1;visibility:visible;transform:none}}
 @media(prefers-reduced-motion:reduce){.about-photo figcaption{transition:none;transform:none}}
+
+/* Both photos fit within one screen: size the stack by the viewport height. */
+.about{padding-top:40px;row-gap:32px}
+.about-photo{max-width:min(240px,calc((100svh - 300px) * .36))}
+.about-photos{padding-bottom:40px}
+@media(max-width:750px){.about{padding-top:32px}.about-photo{max-width:min(240px,calc((100svh - 330px) * .36))}}
