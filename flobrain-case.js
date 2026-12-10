@@ -13,7 +13,7 @@
   dialog.addEventListener('click', event => { if (event.target === dialog) { const r=dialog.getBoundingClientRect(); if(event.clientX<r.left || event.clientX>r.right || event.clientY<r.top || event.clientY>r.bottom) dialog.close(); } });
   const reduced = matchMedia('(prefers-reduced-motion: reduce)');
   // Reveal authored strokes and explicitly marked filled arrows; never animate outlined text.
-  const graphics = [...document.querySelectorAll('.case-graphic')];
+  const graphics = [...document.querySelectorAll('.case-graphic:not([data-static])')];
   const finishGraphic = graphic => {
     graphic.classList.add('is-drawn');
     graphic.classList.remove('is-drawing', 'line-ready');
@@ -40,11 +40,15 @@
     }
   }), { threshold: [0, .15] });
   graphics.forEach((graphic, graphicIndex) => {
-    const lines = [...graphic.querySelectorAll('[stroke]')].filter(line =>
+    // data-draw-only: animate only the connectors marked data-draw-line, at a steady speed.
+    const only = graphic.hasAttribute('data-draw-only');
+    const lines = [...graphic.querySelectorAll(only ? '[data-draw-line]' : '[stroke]')].filter(line =>
       line.getAttribute('stroke') !== 'none' && typeof line.getTotalLength === 'function');
     lines.forEach((line, index) => {
-      line.style.setProperty('--draw-length', Math.ceil(line.getTotalLength()) + 1);
-      line.style.setProperty('--draw-delay', `${Math.min(index * 35, 280)}ms`);
+      const length = Math.ceil(line.getTotalLength()) + 1;
+      line.style.setProperty('--draw-length', length);
+      line.style.setProperty('--draw-delay', line.dataset.drawDelay || `${Math.min(index * 35, 280)}ms`);
+      if (only) line.style.setProperty('--draw-duration', `${Math.max(320, Math.min(1400, length * 1.6))}ms`);
       line.classList.add('draw-line');
     });
     // Exported arrows are filled outlines. A wide animated mask follows their

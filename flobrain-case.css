@@ -106,3 +106,8 @@
  .highlight-sweep .highlight-line{background-size:100% 100%;transition:none}
  .comparison-scroll.is-scroll-linked .comparison-pin{position:static}
 }
+.case-tags{display:flex;flex-wrap:wrap;gap:8px;list-style:none;padding:0}
+.case-tags li{font-family:var(--case-mono);font-weight:500;font-size:11px;line-height:1;letter-spacing:.06em;text-transform:uppercase;color:#77717f;padding:7px 12px;border:1px solid #dcd8e3;border-radius:999px;background:transparent}
+/* "View larger" hint: arrow and text share one vertical center. */
+@media(min-width:601px){.image-expand-hint{display:inline-flex;align-items:center;gap:6px;line-height:1}}
+.image-expand-hint svg{flex:none;display:block;width:13px;height:13px}
