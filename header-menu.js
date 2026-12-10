@@ -15,3 +15,6 @@
   });
   document.addEventListener('pointerdown',event=>groups.forEach(group=>{if(!group.contains(event.target))close(group);}));
 })();
+
+// Clean URLs: show /about instead of /about.html (GitHub Pages serves both).
+(()=>{const p=location.pathname;if(/(^|\.)serinazou\.com$|^serina-zou\.github\.io$/.test(location.hostname)&&/\.html$/.test(p)){const clean=p.replace(/index\.html$/,'').replace(/\.html$/,'');history.replaceState(history.state,'',clean+location.search+location.hash);}})();
