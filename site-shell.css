@@ -10,7 +10,7 @@ header .brand{white-space:nowrap}
 @media(prefers-reduced-motion:reduce){.site-nav a{transition:none}}
 
 /* Site footer with contact links */
-.site-footer{border-top:1px solid #e6e3ea;background:#fafafa;margin-top:0}
+.site-footer{border-top:0;background:#fafafa;margin-top:0}
 .site-footer-inner{width:min(1160px,88vw);margin:0 auto;padding:28px 0 34px;display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:16px 32px}
 .site-footer-name{font-size:15px;font-weight:600;color:#1c1b1e}
 .site-footer-links{display:flex;flex-wrap:wrap;gap:10px 26px}
