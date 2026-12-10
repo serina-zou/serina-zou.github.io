@@ -40,3 +40,12 @@
 .about-photo{max-width:min(240px,calc((100svh - 300px) * .36))}
 .about-photos{padding-bottom:40px}
 @media(max-width:750px){.about{padding-top:32px}.about-photo{max-width:min(240px,calc((100svh - 330px) * .36))}}
+
+/* Skills list below the bio */
+.about-skills{margin-top:44px;padding-top:26px;border-top:1px solid #e3e0e8}
+.about-skills h3{margin:0 0 14px;font-family:var(--case-mono,"Geist Mono",ui-monospace,monospace);font-size:12px;font-weight:500;letter-spacing:.06em;text-transform:uppercase;color:#77717f}
+.about-skills ul{list-style:none;margin:0;padding:0}
+.about-skills li{display:grid;grid-template-columns:minmax(150px,190px) 1fr;gap:4px 22px;padding:13px 0;border-bottom:1px solid #ece9f1;margin:0}
+.about-skills b{font-size:16px;font-weight:600;color:#1c1b1e;line-height:1.45}
+.about-skills span{font-size:15px;line-height:1.55;color:#55515d}
+@media(max-width:600px){.about-skills li{grid-template-columns:1fr}}
