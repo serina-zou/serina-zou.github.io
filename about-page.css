@@ -49,3 +49,26 @@
 .about-skills b{font-size:16px;font-weight:600;color:#1c1b1e;line-height:1.45}
 .about-skills span{font-size:15px;line-height:1.55;color:#55515d}
 @media(max-width:600px){.about-skills li{grid-template-columns:1fr}}
+
+/* Dec 9: sticky title + photos on the left; bio and skills scroll on the right. */
+.about{grid-template-columns:minmax(260px,380px) minmax(0,1fr)}
+.about-aside{position:sticky;top:96px;align-self:start}
+.about-aside h2{margin:0 0 28px}
+.about-photo{width:80%;max-width:min(290px,calc((100svh - 210px) * .375))}
+.about-photo--lemon{margin-top:-84px}
+.about .about-bio{align-self:start;padding-top:96px}
+.about .about-bio p{font-size:17px;line-height:1.8;letter-spacing:0;color:#504b59}
+.about-skills h3{font-size:14px;color:#3a3640}
+@media(max-width:750px){
+ .about{grid-template-columns:1fr}
+ .about-aside{position:static}
+ .about-photos{width:min(330px,100%);margin:0 auto}
+ .about-photo{max-width:min(250px,calc((100svh - 330px) * .38))}
+ .about .about-bio{padding-top:0}
+ .about .about-bio p{font-size:16px;line-height:1.75}
+}
+@media(min-width:751px){
+ .about{padding-bottom:0}
+ .about-aside{top:116px}
+ .about .about-bio{padding-bottom:140px}
+}
