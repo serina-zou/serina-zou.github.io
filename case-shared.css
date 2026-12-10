@@ -42,3 +42,10 @@
 .case-page .comparison-wide .comparison-stage{aspect-ratio:1440/900}
 .case-page .comparison-wide .comparison-stage img{object-fit:cover}
 .comparison-wide .comparison-labels{display:flex;justify-content:space-between;gap:14px}
+/* SDF: numbered list of the 17 audited patterns */
+.pattern-list{list-style:none;counter-reset:pat;margin:6px 0 30px;padding:0;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:0 24px;border-top:1px solid #e3e0e8}
+.pattern-list li{margin:0;counter-increment:pat;display:flex;align-items:baseline;gap:10px;padding:10px 0;border-bottom:1px solid #e3e0e8;font-size:15px;line-height:1.4;color:#35323d}
+.pattern-list li::before{content:counter(pat,decimal-leading-zero);flex:none;width:22px;font-family:var(--case-mono,ui-monospace,monospace);font-size:11px;font-weight:500;letter-spacing:.04em;color:#77717f}
+@media(max-width:900px){.pattern-list{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:480px){.pattern-list{grid-template-columns:1fr}}
+.story-section ol.pattern-list li,.story-section ol.pattern-list li+li{margin:0!important}
