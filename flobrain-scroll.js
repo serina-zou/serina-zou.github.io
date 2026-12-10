@@ -1,7 +1,7 @@
 (() => {
   const reduced = matchMedia('(prefers-reduced-motion: reduce)');
   const revealTargets = [...document.querySelectorAll(
-    '.case-hero > .back-link, .case-hero > .case-eyebrow, .case-hero > h1, .case-hero > .tagline, .case-hero > .meta, .case-hero > p, .case-hero > .cta, .case-hero > figure, .story-section > h2, .story-section > h3, .story-section > p, .story-section > ul, .story-section > .rule, .story-section > figure, .comparison-panel, .case-end > a'
+    '.case-hero > .back-link, .case-hero > .case-eyebrow, .case-hero > h1, .case-hero > .tagline, .case-hero > .meta, .case-hero > p, .case-hero > .cta, .case-hero > figure, .story-section > h2, .story-section > h3, .story-section > p, .story-section > ul, .story-section > .rule, .story-section > figure:not(.static-figure), .comparison-panel, .case-end > a'
   )];
   const heroVideo = document.querySelector('.case-hero > figure');
   heroVideo?.classList.add('reveal-scale');
