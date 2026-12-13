@@ -1,5 +1,17 @@
 (() => {
-  const groups=[...document.querySelectorAll('.header-disclosure')];
+  // The cat icon is a direct link; other header disclosures keep their behavior.
+  document.querySelectorAll('.header-disclosure').forEach(group=>{
+    const button=group.querySelector('button.cat-link');
+    const destination=group.querySelector('.header-pills a');
+    if(!button || !destination)return;
+    const link=document.createElement('a');
+    link.className=button.className;
+    link.href=destination.href;
+    link.setAttribute('aria-label',button.getAttribute('aria-label') || 'Meet my cat!');
+    link.innerHTML=button.innerHTML;
+    group.replaceChildren(link);
+  });
+  const groups=[...document.querySelectorAll('.header-disclosure')].filter(group=>group.querySelector('button') && group.querySelector('.header-pills'));
   function close(group){clearTimeout(group.closeTimer);group.classList.remove('is-open');group.querySelector('button').setAttribute('aria-expanded','false');group.querySelector('.header-pills').inert=true;}
   function open(group){groups.filter(other=>other!==group).forEach(close);clearTimeout(group.closeTimer);group.classList.add('is-open');group.querySelector('button').setAttribute('aria-expanded','true');group.querySelector('.header-pills').inert=false;}
   groups.forEach(group=>{
